@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-28T13:08:58.866Z",
+ "updated": "2026-11-28T21:01:46.781Z",
  "samples": [
+  {
+   "ts": "2026-11-28T20:59:40.094Z",
+   "type": "전체문장배열",
+   "level": "중",
+   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
+    "passage": "① In the framework presented in this book, what is wrong conceptually with the label Obligatory Predication Adjunct, discussed in Section 11.\n② (i) the under-threat facilities (ii) *the expertly engineers (iii) the then president of France 5.\n③ Draw trees for the following sentences: (i) She locked her husband out.\n④ What do the data below suggest regarding the word class status of then ?\n⑤ Review Section 11.\n⑥ Apart from the syntactic EXERCISES 1.\n⑦ In the text we saw that words like the and every are best analysed as belonging to a different word class than elements like warm and tall .\n⑧ Hint: the bracketed strings are small clauses.\n⑨ (ii) We agree with the doctor.",
+    "choices": [
+     "⑧-⑤-④-②-①-⑦-⑥-③-⑨",
+     "⑧-⑤-④-①-②-⑦-⑥-③-⑨",
+     "⑧-⑤-⑥-③-④-②-①-⑦-⑨",
+     "⑤-⑧-④-②-①-⑦-⑥-③-⑨",
+     "⑧-⑤-④-②-①-⑥-⑦-③-⑨"
+    ],
+    "answer": 1,
+    "explanation": "정답 배열은 ⑧-⑤-④-②-①-⑦-⑥-③-⑨. 흐름: ⑧ → ⑤ → ④ → ② → ① → ⑦ → ⑥ → ③ → ⑨ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n② 진단: ①의 ‘Obligatory Predication Adjunct’가 ②의 낱말 보기로 이어진다고 보아, ①과 ②의 맞물림을 거꾸로 읽었습니다. → 처방: 서로 이어지는 문장마다 앞말을 되짚어 가리키는 말이 있는지 찾아 순서를 정하세요.\n③ 진단: ⑥의 ‘Apart from the syntactic EXERCISES 1.’을 ③의 ‘Draw trees’에 바로 이어 붙여, ④의 질문과 ②·①의 답을 끊었습니다. → 처방: 물음과 그 물음에 딸린 보기·답을 한 묶음으로 묶은 뒤, 다른 묶음과 이어 보세요.\n④ 진단: ⑤의 ‘Review Section 11.’이 ⑧보다 먼저라고 보아, 작은 문장이라는 풀이말이 필요한 ③보다 앞에 두어야 할 힌트를 뒤로 밀었습니다. → 처방: ‘Hint’처럼 풀이를 돕는 말은 그 풀이가 필요한 문장 바로 앞에 놓으세요.\n⑤ 진단: ⑥의 ‘Apart from the syntactic EXERCISES 1.’을 ⑦보다 먼저 두어, ⑦의 낱말 갈래 설명과 그에 잇따르는 연습의 흐름을 놓쳤습니다. → 처방: 설명 뒤에 그 설명을 바탕으로 한 연습이 오는지 살펴 순서를 정하세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-11-28T13:08:11.028Z",
    "type": "어법(밑줄)",
@@ -252,31 +277,6 @@
     ],
     "answer": 3,
     "explanation": "해당 문장은 소재는 같지만 글의 논지(주장 전개)에서 벗어난다. 제거하면 앞뒤가 자연스럽게 이어진다.\n[오답 진단·처방]\n① 진단: ①은 ‘주제’라는 뜻이 아니라 ‘주제와 같은 의미’를 가리키는 예시 문장이다. 학생은 ‘주제’라는 단어가 바로 ①이라고 착각했다. → 처방: 문장 전체를 읽고 ‘주제’가 등장하는 위치를 찾으라.\n② 진단: ②는 ‘주제’가 짧고 구체적이어야 한다는 설명이 아니라 ‘주제’가 주로 등장인물 이름이어야 한다는 조건이다. 학생은 ‘짧고 구체적’이라는 표현을 ②로 착각했다. → 처방: ‘짧고 구체적’이라는 문장을 찾아 그 위치를 확인하라.\n④ 진단: ④는 ‘주제’가 대부분 주어가 되어야 한다는 내용이 아니라 ‘대부분의 주어가 주제여야 한다’는 의미이다. 학생은 ‘주어가 주제’라는 문장을 ④로 오해했다. → 처방: ‘주어가 주제’라는 문장을 찾아 그 위치를 확인하라.\n⑤ 진단: ⑤는 ‘일관성’에 관한 설명이며, ‘주제’와 직접적으로 관련이 없다. 학생은 ‘일관성’이라는 단어를 ⑤로 착각했다. → 처방: ‘일관성’이라는 단어가 등장하는 문장을 찾아 그 위치를 확인하라.\n【출제의도】 글의 통일성을 해치는 문장을 판별하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-24T21:18:18.109Z",
-   "type": "전체문장배열",
-   "level": "중",
-   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
-    "passage": "① Instead of writing as clearly and directly as he did in Parts 2 and 3, why in Part 1 did Jefferson choose to write in a style so indirect and impersonal?\n② constrains them to alter their former Systems of government.\n③ One ready answer is that he wanted to lay down a philosophical basis not for our revolution in particular, but for just revolution in general, a profoundly destabilizing idea in Western political thought and one that needed more justification than the colonists’ mere desire to throw off a government they disliked.\n④ ✓ We now must alter our former Systems of government.\n⑤ What is most striking about the style of Part 1 is not just its impersonal generality, but how relentlessly Jefferson uses that style to strip the colonists of any free will of their own and to invest agency in higher forces that coerce the colonists to act: • respect for opinion requires that [the colonists] explain their action • causes impel [the colonists] to separate • prudence dictates that [the colonists] not change government lightly • experience has shown [the colonists] • necessity constrains [the colonists]",
-    "choices": [
-     "②-④-①-③-⑤",
-     "④-②-①-③-⑤",
-     "②-④-③-①-⑤",
-     "②-①-④-③-⑤",
-     "②-④-⑤-①-③"
-    ],
-    "answer": 1,
-    "explanation": "정답 배열은 ②-④-①-③-⑤. 흐름: ② → ④ → ①(Instead) → ③ → ⑤ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n② 진단: 문장 순서에서 ②와 ④를 서로 바꾸어 놓아, ②가 앞에 와야 할 ‘제한’ 문장을 뒤로 밀어버려 흐름이 뒤틀렸다. → 처방: 각 문장을 읽을 때 ‘제한’이 앞에 와야 할지, ‘변경’이 뒤에 와야 할지 문맥을 먼저 파악하고 순서를 정하라.\n③ 진단: ①과 ③을 섞어 놓아 ①이 ‘간접적 스타일’에 대한 설명이 아니라 ③이 ‘철학적 기초’에 대한 설명인 줄로 착각했다. → 처방: 문장마다 주제어(‘스타일’, ‘기초’)를 먼저 확인하고, 같은 주제의 문장끼리 묶어 정렬하라.\n④ 진단: ①이 ‘간접적 스타일’에 대한 설명이고, ④가 ‘시스템 변경’에 관한 문장임을 뒤섞어 ①을 ② 뒤에 두었다. → 처방: 문장 번호가 아닌 내용의 흐름(스타일 → 제한 → 시스템)을 따라가며 순서를 재배치하라.\n⑤ 진단: ⑤가 ‘스타일과 영향’에 대한 설명임을 ③과 혼동해 ⑤를 ③ 앞에 놓았다. → 처방: 문장의 핵심 주제(스타일, 제한, 시스템, 영향)를 먼저 파악하고, 그에 맞는 순서를 정하라.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
    }
   }
  ]
