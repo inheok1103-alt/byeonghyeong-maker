@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-29T10:35:00.982Z",
+ "updated": "2026-11-29T19:23:58.873Z",
  "count": 200,
  "rules": [
+  {
+   "rule": "요약문 유형 문항은 빈칸이 포함된 요약문 문장을 명확히 제시하여 기본 형식을 갖추어야 하며, 각 빈칸은 지문의 핵심 내용을 독립적으로 요약하도록 구성하고 정답 선지에서 동일한 어구의 반복을 지양해야 한다.",
+   "src": "자가학습:요약문AB",
+   "score": 30,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-11-29T19:19:27.736Z"
+  },
+  {
+   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
+   "src": "자가학습:지칭명시",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-11-29T19:23:33.951Z"
+  },
   {
    "rule": "모든 출제 지문은 외부 개입 없이 완결된 텍스트로 제시되어야 하며, 문항은 해당 유형의 본질적 목적을 온전히 달성할 수 있도록 논리적 구조를 갖춰야 한다.",
    "src": "자가학습:연결어빈칸",
@@ -49,14 +65,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-28T03:56:27.124Z"
-  },
-  {
-   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
-   "src": "자가학습:전체문장배열",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-27T22:02:19.768Z"
   },
   {
    "rule": "모든 어법개수형 문항은 정답과 채점 기준을 명확히 정의하고, 채점 시 적용되는 점수 배분표를 사전에 공개하여 평가 실패를 방지한다.",
@@ -1593,14 +1601,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-09-01T14:56:16.978Z"
-  },
-  {
-   "rule": "개선 규칙: 모든 문제에서 지문의 본문은 완전한 문장으로만 구성되어야 하며, 외부 지시문(예: 답변 설명)이나 불완전한 문장은 포함되지 않아야 하고, 선지의 개수는 4~5개로 통일되어야 하며, 발문은 '지문의 본문' 범위를 명확히 명시해야 한다.",
-   "src": "자가학습:무관문장",
-   "score": 55,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-09-01T15:02:49.117Z"
   }
  ],
  "note": "격리 규칙: 사람 검토 대기. 승인 시 learned_rules.json로 이동해야 활성화. 증거(hits)·status(quarantined/eligible) 참고."
