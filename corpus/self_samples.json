@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T02:13:54.101Z",
+ "updated": "2026-11-29T10:35:00.986Z",
  "samples": [
+  {
+   "ts": "2026-11-29T10:31:01.456Z",
+   "type": "연결어빈칸",
+   "level": "중",
+   "audit": "정답 코드생성됨(LLM 지정 연결어를 코드가 원문검증·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "As you carefully read what you have written to improve wording and catch errors of spelling and punctuation, the thing to do before anything else is to see whether you could use sequences of subjects and verbs instead of the same ideas expressed in nouns. ___(A)___ ✓ As you edit, first replace nominalizations with clauses. I compressed five phrases into five words: carefully read what you have written S edit the thing to do before anything else S first use X instead of Y S replace nouns instead of verbs S nominalizations sequences of subjects and verbs S clauses I can offer no principle that tells you when to replace a phrase with a word, much less give you the word. I can point out only that you often can, and that you should be alert for opportunities to do so—which is to say, try. ___(B)___ some common phrases (boldfaced) to watch for. Note that some of these let you turn a nominalization into a verb (both italicized):",
+    "choices": [
+     "That is, …… That is",
+     "In contrast …… Similarly",
+     "That is, …… Here are",
+     "However …… That is",
+     "That is, …… As a result"
+    ],
+    "answer": 3,
+    "explanation": "(A)는 앞 내용과 '재진술' 관계로 That is,, (B)는 '예시' 관계로 Here are가 알맞다. 나머지 선지는 논리 관계가 맞지 않는다.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-11-28T20:59:40.094Z",
    "type": "전체문장배열",
@@ -252,31 +277,6 @@
     ],
     "answer": 2,
     "explanation": "정답 배열은 ⑥-⑦-⑨-④-⑧-③-①-②-⑤. 흐름: ⑥ → ⑦ → ⑨(They) → ④ → ⑧ → ③ → ① → ② → ⑤(It) — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: ⑥에서 말한 '쓰려는 것들'을 ⑦에서 '주제'라고 바로 정의하는 연결을 놓치고, ⑨에서 주제의 특징을 먼저 설명하는 것으로 오해했습니다. → 처방: 대명사가 가리키는 대상을 정확히 파악하여 문장 간의 정의 관계를 먼저 연결하세요.\n③ 진단: 글의 도입부에서 제시된 핵심 조언(⑥)에 대한 구체적인 설명(⑦, ⑨)을 건너뛰고, 조언을 따르지 않았을 때 발생하는 문제점(②, ①, ⑤)으로 성급하게 넘어갔습니다. → 처방: 글의 흐름이 개념 정의와 설명에서 문제 제기로 넘어가는 전환점을 정확히 파악하세요.\n④ 진단: 문장 시작의 어려움(①)이라는 일반적인 문제 제기보다 독자들이 주제에 빨리 도달하고 싶어 한다는 구체적인 이유(②)를 먼저 제시하여 논리적 순서를 혼동했습니다. → 처방: 일반적인 진술이 먼저 나오고 그에 대한 구체적인 설명이나 원인이 뒤따르는 논리적 흐름을 따르세요.\n⑤ 진단: 대명사 'Those'로 시작하는 ⑦번 문장이 글의 첫 문장이 될 수 없음을 간과하고, 핵심 조언을 제시하는 ⑥번 문장보다 먼저 배치했습니다. → 처방: 대명사로 시작하는 문장은 앞 문장의 내용을 받아야 하므로 글의 첫 문장이 될 수 없음을 기억하세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-25T15:45:41.397Z",
-   "type": "무관문장",
-   "level": "중",
-   "audit": "정답 코드생성됨(삽입 위치를 코드가 결정) · 코드 생성 정답(위치표식형)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글에서 전체 흐름과 관계 없는 문장은?",
-    "passage": "Lesson 5 Cohesion and Coherence 75 Here’s the point: Before you begin writing, name the things you are writing about. ① Those are your topics. ② They should be short, concrete, familiar words, and more often than not, they should name the main characters in your story. ③ The cat, which was perched on the windowsill, suddenly remembered the forgotten recipe for apple pie. ④ Most of your subjects should be topics. ⑤ Most impor­ tant, be consistent: do not vary your subjects for the sake of variety. Your topics should tell your readers what a passage is globally “about. ” Avoiding Distractions at the Beginning of a Sentence It is hard to begin a sentence well. Readers want to get to a ­subject/ topic quickly, but too often we begin sentences in ways that keep readers from getting there. It’s called throat-clearing. Throat-­ clearing typically begins with metadiscourse (review pp. 58–59) that connects a sentence to the previous one, with transitions such as and, but, therefore:",
-    "choices": [
-     "①",
-     "②",
-     "③",
-     "④",
-     "⑤"
-    ],
-    "answer": 3,
-    "explanation": "해당 문장은 소재는 같지만 글의 논지(주장 전개)에서 벗어난다. 제거하면 앞뒤가 자연스럽게 이어진다.\n[오답 진단·처방]\n① 진단: ①은 ‘주제’라는 뜻이 아니라 ‘주제와 같은 의미’를 가리키는 예시 문장이다. 학생은 ‘주제’라는 단어가 바로 ①이라고 착각했다. → 처방: 문장 전체를 읽고 ‘주제’가 등장하는 위치를 찾으라.\n② 진단: ②는 ‘주제’가 짧고 구체적이어야 한다는 설명이 아니라 ‘주제’가 주로 등장인물 이름이어야 한다는 조건이다. 학생은 ‘짧고 구체적’이라는 표현을 ②로 착각했다. → 처방: ‘짧고 구체적’이라는 문장을 찾아 그 위치를 확인하라.\n④ 진단: ④는 ‘주제’가 대부분 주어가 되어야 한다는 내용이 아니라 ‘대부분의 주어가 주제여야 한다’는 의미이다. 학생은 ‘주어가 주제’라는 문장을 ④로 오해했다. → 처방: ‘주어가 주제’라는 문장을 찾아 그 위치를 확인하라.\n⑤ 진단: ⑤는 ‘일관성’에 관한 설명이며, ‘주제’와 직접적으로 관련이 없다. 학생은 ‘일관성’이라는 단어를 ⑤로 착각했다. → 처방: ‘일관성’이라는 단어가 등장하는 문장을 찾아 그 위치를 확인하라.\n【출제의도】 글의 통일성을 해치는 문장을 판별하는 능력을 평가한다."
    }
   }
  ]
