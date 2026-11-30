@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-30T02:02:14.329Z",
+ "updated": "2026-11-30T11:46:56.007Z",
  "samples": [
+  {
+   "ts": "2026-11-30T11:46:26.310Z",
+   "type": "연결어빈칸",
+   "level": "중",
+   "audit": "정답 코드생성됨(LLM 지정 연결어를 코드가 원문검증·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 2,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "Y: You ­shouldn’t have put them ?there / in ­those places. Plexity-­neutral triggers.  ___(A)___ triggers are neutral to plexity and are able to refer to ­either a uniplex or a multiplex target. This holds for the relative pronouns who/which/ that (see section 2.2.7 for relative pronouns as triggers), as illustrated in (30).7 (30)  I like a person / ­people who can talk sports with me. In my judgment, further, a TV chef could even say (31a) as he proceeds to demonstrate in quick succession the two actions of radish slicing and pancake flipping. If so, his trigger thus, with targets in the ontological subcategory of manner, ­here targets two separate manners. Likewise, a speaker could say (31b) while quickly moving her hands three times progressively further apart. ___(B)___, her trigger yay, with targets in the ontological subcategory of “distance between,” ­here targets three dif­fer­ent distances between her hands. (31)  a. You slice a radish and flip a pancake thus.",
+    "choices": [
+     "Other …… Moreover",
+     "Other …… For example",
+     "However …… Indeed",
+     "Other …… Thus",
+     "Other …… To put it simply"
+    ],
+    "answer": 4,
+    "explanation": "(A)는 앞 내용과 '첨가' 관계로 Other, (B)는 '재진식' 관계로 Thus 가 알맞다. 나머지 선지는 논리 관계가 맞지 않는다.\n[오답 진단·처방]\n① 진단: (A)의 ‘Plexity-neutral triggers’와 같은 대상을 다시 가리키는 ‘Other triggers’는 맞지만, (B) 뒤는 앞의 예를 보태는 자리가 아니라 ‘Likewise’로 앞 사례와 나란한 사례를 잇는 자리라 ‘Moreover’로 관계를 오해했습니다. → 처방: 빈칸마다 앞뒤 문장이 같은 말을 되풀이하는지, 새 사례를 나란히 드는지 살펴 연결말의 쓰임을 맞추세요.\n② 진단: (A)의 ‘Plexity-neutral triggers’라는 대상을 다시 가리켜야 하는데, ‘Other triggers’를 예를 들기 위한 말로 읽어 빈칸에 넣었습니다. → 처방: 빈칸 앞뒤에서 가리키는 대상이 이어지는지 먼저 확인한 뒤, 대상이 바뀌지 않으면 같은 대상을 가리키는 말을 고르세요.\n③ 진단: (A)에서 ‘However triggers’라고 하면 뒤 설명이 앞의 ‘Plexity-neutral triggers’와 맞서는 듯 읽히지만, 지문은 그 특징을 그대로 설명하므로 ‘However’는 맞지 않습니다. → 처방: 연결말을 넣기 전에 앞뒤 내용이 맞서는지 이어지는지 따져, 맞서는 내용이 없으면 맞섬을 나타내는 말을 빼세요.\n⑤ 진단: (A)의 빈칸에는 ‘Plexity-neutral triggers’를 가리키는 말이 필요하지만, ‘To put it simply’는 앞 내용을 쉽게 다시 말할 때 쓰는 말이라 지문의 문장 짜임과 맞지 않습니다. → 처방: 빈칸에 들어갈 말이 뒤의 명사를 꾸미는지 먼저 살펴, 문장 짜임에 들어맞지 않는 말은 제외하세요.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-11-30T02:02:13.903Z",
    "type": "연결어빈칸",
@@ -252,25 +277,6 @@
     ],
     "answer": 4,
     "explanation": "정답 조합: (A) a cow made - (B) for rowing - (C) can add up. 각 네모에서 문법 규칙상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: 지문에서 소가 낸 소리를 가리키므로 과거형인 “a cow made”가 맞지만, “for row”를 골라 전치사 “for” 뒤에 동사원형을 쓸 수 있다고 혼동했어요. → 처방: 전치사 뒤에 동작을 나타내는 말이 오면 동사에 ‘-ing’를 붙였는지 확인하세요.\n② 진단: “for rowing”은 맞지만, “can” 뒤에는 동사원형이 와야 하는데 “can adds up”을 골랐어요. → 처방: 조동사 “can” 뒤의 동사는 주어의 수와 관계없이 동사원형인지 확인하세요.\n③ 진단: “for rowing”과 “can add up”은 맞지만, 소가 낸 소리를 가리키는 자리에 “a cow make”를 골라 과거형을 놓쳤어요. → 처방: 빈칸 앞뒤의 뜻을 살펴 동작이 이미 일어난 일인지 확인한 뒤 시제를 고르세요.\n⑤ 진단: “a cow make”로 소리가 이미 난 상황에 현재형을 썼고, “for row”로 전치사 뒤에 동사원형을 써도 된다고 혼동했어요. 또 “can adds up”으로 조동사 뒤에 ‘-s’를 붙였어요. → 처방: 각 빈칸을 따로 살펴 과거 시제, 전치사 뒤의 ‘-ing’, 조동사 뒤의 동사원형을 차례로 확인하세요.\n【출제의도】 문장 구조 속 어법 요소(수일치·시제·태·준동사·병렬 등)의 정오를 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-27T02:57:13.499Z",
-   "type": "우리말해석",
-   "level": "중",
-   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] Confusing Words and Homonyms 39 mood an emotional state mooed the sound a cow made moose an animal mousse type of dessert morning start of the day, between night and afternoon mourning sorrow over someone’s death muscle ﬁbrous tissue mussel edible marine bivalve mustard yellow condiment mustered assembled, gathered naval pertaining to ships navel belly button, umbilicus need (see knead) new (see knew) night (see knight) no (see know) none not one, not any nun female member of a religious order nose (see knows) not (see knot) number (see amount) oar a blade for rowing or conjunction ore metal-bearing mineral or rock odd (see awed) of (see have) on to vs. onto Use onto if you can add up before on.",
-    "passage": "",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
    }
   }
  ]
