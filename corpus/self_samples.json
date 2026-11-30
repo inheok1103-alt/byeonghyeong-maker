@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T19:23:58.878Z",
+ "updated": "2026-11-30T02:02:14.329Z",
  "samples": [
+  {
+   "ts": "2026-11-30T02:02:13.903Z",
+   "type": "연결어빈칸",
+   "level": "중",
+   "audit": "정답 코드생성됨(LLM 지정 연결어를 코드가 원문검증·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "The ungrammaticality of sentences like *All hell wants to break loose can be attributed to the fact that want is a control predicate, and hence (in order to derive such a structure) it would be necessary to assume that all hell originates as the subject of want, and that break loose has a separate PRO subject of its own: but this would violate the requirement that (on its idiomatic use) all hell can only occur as the subject of break loose, and conversely break loose (in its idiomatic use) only allows all hell as its subject. ___(A)___, All hell seems to break loose is grammatical because seem is a raising predicate, and so all hell can originate as the subject of break loose and then be raised up to become the subject of the tense affix in T in the seem clause. ___(B)___ property which differentiates the two types of predicate is that raising predicates like seem preserve truth-functional equivalence under passivisation, so that (89a) below is synonymous with (89b):",
+    "choices": [
+     "That is …… To put it simply",
+     "By contrast …… A further",
+     "By contrast …… For example",
+     "By contrast …… That is",
+     "That is …… For instance"
+    ],
+    "answer": 2,
+    "explanation": "(A)는 앞 내용과 '대조' 관계로 By contrast, (B)는 '첨가' 관계로 A further 가 알맞다. 나머지 선지는 논리 관계가 맞지 않는다.\n[오답 진단·처방]\n① 진단: ‘That is’는 앞의 설명을 다시 풀어 말할 때 쓰이지만, ‘All hell wants to break loose’는 문법에 맞지 않고 ‘All hell seems to break loose’는 문법에 맞다는 대조를 놓쳤습니다. → 처방: 빈칸 앞뒤 문장의 문법성이나 뜻이 서로 맞서는지 먼저 살피고, 맞서면 대조를 나타내는 말을 고르세요.\n③ 진단: (A)의 대조는 알아차렸지만, (B) 뒤의 ‘property which differentiates the two types of predicate’는 두 술어의 차이를 새로 덧붙이는 말인데 ‘For example’로 예를 드는 말과 혼동했습니다. → 처방: 빈칸 뒤 문장이 앞 내용을 풀어 쓰는지, 예를 드는지, 새 차이를 더하는지 살펴 연결말을 고르세요.\n④ 진단: (A)의 대조는 알아차렸지만, (B)의 ‘property which differentiates the two types of predicate’가 앞의 설명을 바꿔 말하는 것이 아니라 추가 성질을 제시한다는 점을 놓쳤습니다. → 처방: 빈칸 뒤 문장에 ‘또 다른 성질’처럼 새 정보가 나오는지 확인하고, 다시 말하기와 추가하기를 구분하세요.\n⑤ 진단: (A)에서 두 문장의 문법성이 대조된다는 점을 놓쳐 ‘That is’를 골랐고, (B)에서도 추가 성질을 예로 드는 말과 혼동했습니다. → 처방: 각 빈칸의 앞뒤 문장을 따로 읽어 관계를 정리한 뒤, 대조·덧붙임·예시 가운데 알맞은 관계를 골라 넣으세요.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-11-29T19:21:27.033Z",
    "type": "요약문AB",
@@ -246,31 +271,6 @@
     "choices": [],
     "answer": 0,
     "explanation": "[모범답안] QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
-   }
-  },
-  {
-   "ts": "2026-11-26T19:43:06.026Z",
-   "type": "문장삽입",
-   "level": "중",
-   "audit": "정답 코드생성됨(추출·슬롯 배치를 코드가 수행) · 코드 생성 정답(위치표식형)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
-    "passage": "[주어진 문장] 1 A puzzle in linguistics: the syntactic structure of coordination 42 3.\n\nContents Preface page vii Acknowledgments xiii 1 an adventure in ambiguity with one ﬁsh two ﬁsh 1 1. 1 How an 8-word title can have many interpretations 2 1. 2 Syntax and punctuation 5 Coda 12 2 exceptional students and teachers 13 2. 1 Syntactic structure in coordinate constructions 13 2. 2 Ambiguities with multiple coordination 21 Coda 23 3 Introduction to Language and Linguistics 25 3. 1 Ambiguity in the interpretation of conjuncts 25 3. 2 What a language is: the lexicon 29 3. 1 The mental lexicon 29 3. 2 Some structure in the mental lexicon 31 3. 3 What a language is: the computational procedure 34 3. ( ① ) 4 What is language? ( ② ) 5 What is linguistics? ( ③ ) 6 On the use and misuse of and 45 Coda 50 4 a review of a book by two philosophers 53 4. ( ④ ) 1 The syntactic structure of complex noun phrases 53 4. ( ⑤ ) 1 The syntax of prepositional phrase modiﬁers 54 4. 2 From prepositional phrase to clausal modiﬁers 56 4. 2 The syntactic analysis of (relative) clauses 60 4. 1 Syntactic variation in relative clauses 67 4. 3 Inﬁnitival clauses 69 4. 1 Ending a relative clause with a preposition 74 4. 4 Mental grammar vs. prescriptive rules 75 4. 1 The stranded preposition mistake 76 4. 2 The split inﬁnitive mistake 83 4. 3 that vs. which: restrictive vs. nonrestrictive relative clauses 88 Coda 92 v",
-    "choices": [
-     "①",
-     "②",
-     "③",
-     "④",
-     "⑤"
-    ],
-    "answer": 3,
-    "explanation": "주어진 문장의 연결 단서가 ③ 앞뒤 문장과만 자연스럽게 이어진다(원문 위치).\n【출제의도】 주어진 문장의 지시어·연결어 단서로 흐름이 끊긴 위치를 찾는 능력을 평가한다."
    }
   }
  ]
