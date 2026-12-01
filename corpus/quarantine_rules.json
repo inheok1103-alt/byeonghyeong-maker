@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T02:19:49.322Z",
+ "updated": "2026-12-01T19:32:11.136Z",
  "count": 200,
  "rules": [
+  {
+   "rule": "모든 문항에서 발문과 선지의 평가 유형을 지문에 실제로 제시된 정보와 추론 근거에 맞추고, 지문만으로 답을 도출할 수 없는 유형은 해당 지문에 적합한 유형으로 수정한다.",
+   "src": "자가학습:심경변화",
+   "score": 2,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-01T19:27:19.442Z"
+  },
+  {
+   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
+   "src": "자가학습:주제문완성",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-01T19:31:33.700Z"
+  },
   {
    "rule": "모든 지문은 완전한 형태로 제공되어야 하며, 그 내용은 필자의 주장을 명확하고 일관성 있게 뒷받침해야 한다.",
    "src": "자가학습:필자주장",
@@ -25,14 +41,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-29T19:19:27.736Z"
-  },
-  {
-   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
-   "src": "자가학습:지칭명시",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-29T19:23:33.951Z"
   },
   {
    "rule": "모든 출제 지문은 외부 개입 없이 완결된 텍스트로 제시되어야 하며, 문항은 해당 유형의 본질적 목적을 온전히 달성할 수 있도록 논리적 구조를 갖춰야 한다.",
@@ -1593,14 +1601,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-09-01T18:36:02.507Z"
-  },
-  {
-   "rule": "모든 오류 수정 시에는 문법적 완전성(조동사+준동사+수동태/명사형 등)과 제시된 오류 개수에 정확히 일치하는 기호(ⓐ~ⓓ)를 사용해야 하며, 수정은 완전한 문장 형태 또는 해당 품사로만 한정하여야 한다.",
-   "src": "자가학습:틀린문장 고쳐쓰기",
-   "score": 65,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-09-01T18:36:32.248Z"
   }
  ],
  "note": "격리 규칙: 사람 검토 대기. 승인 시 learned_rules.json로 이동해야 활성화. 증거(hits)·status(quarantined/eligible) 참고."
