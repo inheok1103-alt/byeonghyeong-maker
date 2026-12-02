@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-01T19:32:11.136Z",
+ "updated": "2026-12-02T16:16:52.344Z",
  "count": 200,
  "rules": [
+  {
+   "rule": "모든 문항은 객관식 형식으로 구성하고, 정답과 평가 기준을 명확히 정의하여 자동 평가가 가능하도록 한다.",
+   "src": "자가학습:네모어휘ABC",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-02T16:14:51.728Z"
+  },
+  {
+   "rule": "문제 출제 단계에서 정답과 채점 기준을 명확히 정의하고, 자동 채점 로직을 사전 테스트하여 평가 실패를 방지한다.",
+   "src": "자가학습:본문어변형빈칸",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-02T16:16:39.171Z"
+  },
   {
    "rule": "모든 문항에서 발문과 선지의 평가 유형을 지문에 실제로 제시된 정보와 추론 근거에 맞추고, 지문만으로 답을 도출할 수 없는 유형은 해당 지문에 적합한 유형으로 수정한다.",
    "src": "자가학습:심경변화",
@@ -65,14 +81,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-28T20:57:49.844Z"
-  },
-  {
-   "rule": "문제 출제 단계에서 정답과 채점 기준을 명확히 정의하고, 자동 채점 로직을 사전 테스트하여 평가 실패를 방지한다.",
-   "src": "자가학습:본문어변형빈칸",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-28T21:01:28.179Z"
   },
   {
    "rule": "The account behind this API key doesn't have enough credits. Please [top up](https://enter.pollinations.ai/top-up?ref=agent_low_balance_topup) or [complete a quest](https://enter.pollinations.ai/quests?ref=agent_low_balance_quests), then try again.",
@@ -217,14 +225,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-22T21:49:24.148Z"
-  },
-  {
-   "rule": "모든 문항은 객관식 형식으로 구성하고, 정답과 평가 기준을 명확히 정의하여 자동 평가가 가능하도록 한다.",
-   "src": "자가학습:네모어휘ABC",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-22T21:50:43.897Z"
   },
   {
    "rule": "문항은 반드시 최소한 하나의 명확한 정답과 그 정답을 뒷받침할 수 있는 충분한 문맥을 제공하며, 선택지(선지)를 포함해 오답의 매력도와 비중복성을 평가할 수 있도록 설계한다.",
