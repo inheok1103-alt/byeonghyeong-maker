@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02T16:16:52.348Z",
+ "updated": "2026-12-03T18:19:44.498Z",
  "samples": [
+  {
+   "ts": "2026-12-03T18:17:05.190Z",
+   "type": "네모어휘ABC",
+   "level": "중",
+   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
+    "passage": "Cognitive English Grammar 54 3.3.2 Degrees of conceptual and grammatical integration There are many gradations in how (A) [loosely / tightly] or tightly two situations are integrated. A (B) [weak / strong] conceptual link between two situations is matched by a weak grammatical link and typically ﬁnds expression in juxtaposition. According to the principle of conceptual distance, juxtaposed sentences are separated from each other and constitute independent grammatical units. Their separation is clearly signalled by falling intonation and an intonation break in spoken language, as in the juxtaposed sentences “I saw the burglar ↘∥ He ran away”. In written language, juxtaposition is marked by a full stop. The temporal relation between juxtaposed sentences is not explicitly stated, but is inferable from the principle of sequential order: the ﬁrst sentence denotes the (C) [later / earlier] event, the second sentence the later event. When the order of the sentences is reversed, as in (13), their temporal order changes too. (13) a. I saw the burglar. He ran away.",
+    "choices": [
+     "(A) loosely - (B) strong - (C) later",
+     "(A) tightly - (B) weak - (C) earlier",
+     "(A) loosely - (B) weak - (C) later",
+     "(A) loosely - (B) strong - (C) earlier",
+     "(A) loosely - (B) weak - (C) earlier"
+    ],
+    "answer": 5,
+    "explanation": "정답 조합: (A) loosely - (B) weak - (C) earlier. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-01T19:31:52.000Z",
    "type": "주제문완성",
@@ -252,25 +277,6 @@
     ],
     "answer": 2,
     "explanation": "틀린 곳은 ⓐ(the specifier of a thematic verbs → the specifier of a thematic verb), ⓑ(were assigned to the specifier → was assigned to the specifier) — 총 2개.\n【출제의도】 문장 구조 속 어법 요소(수일치·시제·태·준동사·병렬 등)의 정오를 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-27T12:32:57.066Z",
-   "type": "첫글자어휘",
-   "level": "중",
-   "audit": "정답 코드생성됨(빈칸·첫글자 힌트, 동일어 전수 빈칸으로 노출 차단)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 빈칸에 들어갈 단어를 주어진 첫 글자로 시작하여 쓰시오. (본문에 쓰인 형태 그대로)",
-    "passage": "Ray English 지문 전문 · 원문 그대로 24번 제목 · T I T L E 도파민의 시소 제목 스크롤로 급등한 도파민이 항상성 때문에 기준선 아래로 급락한다 — '도파민 시소' 소재 소셜미디어와 도파민 Social media and dopamine 주제 스크롤로 급등한 도파민은 항상성 때문에 기준선 아래로 급락한다 Dopamine spikes from scrolling crash below baseline 제목 도파민 시소 The Dopamine Seesaw: How Scrolling Makes You Feel 한눈에 소셜미디어를 스크롤하면 도파민이 급등해 기분이 좋아지지만, 뇌는 늘 균형(항상성)을 추구하므로 곧 기준선 ‘아래로’ 급락해 오 히려 더 우울해 진다. ‘오른 것은 내려온다’는 원리가 작동하는 ‘도파민 시소’가 글의 핵심이다. 지문 전문 — 시험지 원문 Let’s look at what is o________ in your brain when scrolling on social media, a quick dopamine activity. You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain. The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’. Your brain and body are always seeking something called ‘homeostasis’, which simply means balance. With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?’ In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling. 지문 전문 · 원문 그대로",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] occurring — 문단의 논지상 이 자리에는 'occurring'가 유일하게 자연스럽다.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
