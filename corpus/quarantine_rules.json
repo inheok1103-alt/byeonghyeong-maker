@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T09:48:22.441Z",
+ "updated": "2026-12-04T19:14:00.874Z",
  "count": 200,
  "rules": [
+  {
+   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
+   "src": "자가학습:주제문완성",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-04T19:13:58.074Z"
+  },
   {
    "rule": "모든 문항은 객관식 형식으로 구성하고, 정답과 평가 기준을 명확히 정의하여 자동 평가가 가능하도록 한다.",
    "src": "자가학습:네모어휘ABC",
@@ -25,14 +33,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-12-01T19:27:19.442Z"
-  },
-  {
-   "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
-   "src": "자가학습:주제문완성",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-12-01T19:31:33.700Z"
   },
   {
    "rule": "모든 지문은 완전한 형태로 제공되어야 하며, 그 내용은 필자의 주장을 명확하고 일관성 있게 뒷받침해야 한다.",

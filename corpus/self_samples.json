@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-04T09:48:22.446Z",
+ "updated": "2026-12-04T19:14:00.878Z",
  "samples": [
+  {
+   "ts": "2026-12-04T19:14:00.295Z",
+   "type": "주제문완성",
+   "level": "중",
+   "audit": "서술형 단어수 15 실측·발문 동기화",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 요지를 영어 한 문장으로 완성하시오. 글의 핵심 내용을 나타내는 상위어를 사용하고, ‘대상’과 ‘평가’를 모두 포함할 것. 주어진 단어는 사용할 수 없음.",
+    "passage": "",
+    "choices": [],
+    "answer": 0,
+    "explanation": "[모범답안] Texts achieve coherence by meaningfully linking situations, a crucial ability in producing and understanding discourse.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 형식·표현 준수 · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관)\n감점: 철자·어형 오류 1개당 −1(형식점 내).\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
+   }
+  },
   {
    "ts": "2026-12-03T18:17:05.190Z",
    "type": "네모어휘ABC",
@@ -252,31 +267,6 @@
     ],
     "answer": 5,
     "explanation": "정답 배열은 ②-④-⑤-⑥-⑧-⑦-③-①. 흐름: ② → ④ → ⑤ → ⑥ → ⑧(Moreover) → ⑦ → ③ → ① — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: ④의 ‘앞에서 내린 결론’을 먼저 제시하고 ②의 ‘전혀 다른 배역 배정’을 뒤에 두어, 대조의 대상이 앞서 나왔다는 점을 놓쳤습니다. → 처방: ‘이전 결론과 다르다’처럼 앞 내용을 받아 가리키는 말을 찾아, 그 내용이 먼저 나오도록 배열하세요.\n② 진단: ⑧의 ‘더욱이’가 앞 내용을 보태는 말인데, ⑥보다 먼저 두어 구조가 부정확하다는 문제 제기보다 덧붙임이 앞서게 했습니다. → 처방: 덧붙임을 나타내는 말을 표시하고, 그 앞에 무엇을 보태는지 확인해 순서를 정하세요.\n③ 진단: ①의 사건 구조를 ③의 구체적인 사건 설명보다 먼저 두어, ‘the event structure is’가 뒤에서 풀어 설명할 내용을 앞질렀습니다. → 처방: ‘다음과 같다’처럼 뒤에 설명이나 풀이가 이어지는 표현은 그 풀이보다 앞에 놓으세요.\n④ 진단: ③의 ‘the butler opened the door’ 사례를 ⑦의 ‘여기에 표현된 사건 구조’를 소개하는 문장보다 앞세워, 사례가 가리키는 대상이 먼저 제시되어야 한다는 흐름을 놓쳤습니다. → 처방: ‘여기에’가 가리키는 사건 구조를 먼저 제시한 뒤 그 구조를 보여 주는 사례를 이어 붙이세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-27T22:05:40.223Z",
-   "type": "어법개수형",
-   "level": "중",
-   "audit": "정답 코드생성됨(오류 2개를 코드가 주입) · ⚠ 해설에서 오류어 추출 실패(수동 확인)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "밑줄 친 부분 중 어법상 틀린 것의 개수는? (①1개~⑤5개)",
-    "passage": "Unfortunately this is an entirely different set of \u0002-role assignments to what we have previously found. We concluded above that the theme \u0002-role is assigned to ⓐ<u>the specifier of a thematic verbs</u>, not its complement position. The agent, on the other hand, ⓑ<u>were assigned to the specifier</u> of a light verb ⓒ<u>taking a VP complement</u>. If we are to maintain the UTAH, either the structure in (45) is inaccurate, or ⓓ<u>our analyses of unaccusative</u> and light verbs is. Moreover, the structure of the VP in (45) is simple, in comparison to that of verbal complexes involving light verbs, as in (32), for example. Yet the event structure expressed here is not simple. In the butler opened the door, there is an event involving the butler doing something and an event involving ⓔ<u>the door being open</u> and clearly the first event causes the second. Hence the event structure is: (46) e = e1 → e2 : e1 = ‘the butler did something’",
-    "choices": [
-     "1개",
-     "2개",
-     "3개",
-     "4개",
-     "5개"
-    ],
-    "answer": 2,
-    "explanation": "틀린 곳은 ⓐ(the specifier of a thematic verbs → the specifier of a thematic verb), ⓑ(were assigned to the specifier → was assigned to the specifier) — 총 2개.\n【출제의도】 문장 구조 속 어법 요소(수일치·시제·태·준동사·병렬 등)의 정오를 판단하는 능력을 평가한다."
    }
   }
  ]
