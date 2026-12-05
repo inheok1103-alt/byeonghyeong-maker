@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-04T19:14:00.874Z",
+ "updated": "2026-12-05T01:55:36.989Z",
  "count": 200,
  "rules": [
+  {
+   "rule": "모든 어휘(밑줄) 문항은 빈칸에 들어갈 정답을 한 가지로 제한하고, 그 정답을 명확히 정의하여 자동 평가가 가능하도록 한다.",
+   "src": "자가학습:어휘(밑줄)",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-05T01:51:13.543Z"
+  },
+  {
+   "rule": "문항은 평가 기준을 명확히 제시하고, 채점자가 주관적 판단 없이 객관적으로 평가할 수 있는 구체적 답변을 요구하도록 설계한다.",
+   "src": "자가학습:밑줄함의",
+   "score": 0,
+   "status": "quarantined",
+   "hits": 1,
+   "ts": "2026-12-05T01:55:15.891Z"
+  },
   {
    "rule": "The API key used for this request has reached its budget. Please [raise the key budget](https://enter.pollinations.ai/edit-key?id=89idjaTSg2hI4YwZDuO8ZME5Ma6GrFps&ref=agent_key_budget), then try again.",
    "src": "자가학습:주제문완성",
@@ -169,14 +185,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-24T11:02:16.336Z"
-  },
-  {
-   "rule": "문항은 평가 기준을 명확히 제시하고, 채점자가 주관적 판단 없이 객관적으로 평가할 수 있는 구체적 답변을 요구하도록 설계한다.",
-   "src": "자가학습:밑줄함의",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-24T11:04:11.797Z"
   },
   {
    "rule": "문제의 정답이 명확히 정의되고, 평가 기준이 객관적이며, 학생이 정답을 도출할 수 있는 충분한 정보를 제공하도록 설계한다.",
@@ -521,14 +529,6 @@
    "status": "quarantined",
    "hits": 1,
    "ts": "2026-11-04T23:46:07.013Z"
-  },
-  {
-   "rule": "모든 어휘(밑줄) 문항은 빈칸에 들어갈 정답을 한 가지로 제한하고, 그 정답을 명확히 정의하여 자동 평가가 가능하도록 한다.",
-   "src": "자가학습:어휘(밑줄)",
-   "score": 0,
-   "status": "quarantined",
-   "hits": 1,
-   "ts": "2026-11-04T23:49:37.612Z"
   },
   {
    "rule": "모든 출제 지문은 고등학생의 영어 독해 능력 평가에 적합한 일반적인 주제와 난이도를 유지하며, 내용의 완결성과 문항 출제에 충분한 길이를 갖추어야 한다.",

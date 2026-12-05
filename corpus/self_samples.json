@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-04T19:14:00.878Z",
+ "updated": "2026-12-05T01:55:36.992Z",
  "samples": [
+  {
+   "ts": "2026-12-05T01:52:32.090Z",
+   "type": "어휘(밑줄)",
+   "level": "중",
+   "audit": "정답위치 코드생성됨(치환·밑줄 코드처리·문장분산·담화근거 해설) · 어휘 위치검증 통과",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 밑줄 친 ⓐ~ⓔ 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "Page 89 The ⓐ<u>downward</u> and ⓑ<u>upward</u> entailments are summarized in (47). The environments which allow ⓒ<u>negative</u> polarity items were listed in (44), repeated here in (48). As we see, the NPI licensing environments are ⓓ<u>approximately</u> the downward-entailing environments, as predicted. EXERCISES (A) ⓔ<u>Restricted</u> Quantifier Notation: Basic Review Using restricted quantifier notation, give the formulae for the sentences below. Example: John photographed every model that Bill hired. [Every x: MODEL(x) & HIRE(b, x)] PHOTOGRAPH(j, x) Anne has read most books on psychoanalysis. Few who knew him supported Baxter. Some students who heard both concerts were interviewed by Holmes. Morris showed Jane every fingerprint he dusted. Marcia peeled and quartered three apples. Most travellers entering or leaving Australia visit Sydney. Ramòn signs every sculpture he makes. Marcia and Clive ate four apples each. Jones restored and sold several valuable paintings. Most bulbs will not grow if they are dry. (B) Two Quantifiers: Scopal Ambiguity Using restricted quantifier notation, give the two representations for each sentence below and indicate their meanings. < previous page page_89 next page >",
+    "choices": [
+     "ⓐ",
+     "ⓑ",
+     "ⓒ",
+     "ⓓ",
+     "ⓔ"
+    ],
+    "answer": 4,
+    "explanation": "정답 ⓓ: 문맥상 'exactly'가 와야 하는데 'approximately'가 쓰여 부적절하다 — 앞 문장이 NPI 허용 환경과 하향 함의 환경을 동일시하고, 이어지는 “as predicted”가 그 일치를 예상된 결과로 연결하므로 두 환경의 일치 정도를 약화하지 않는 exactly 가 필요하다.. [극성] 정답=완전한 일치 ↔ 오답=근사적 일치\n[오답 진단·처방]\n① 진단: ⓐ ‘downward’는 아래로 향하는 함의 환경을 가리키므로, ‘downward and upward entailments’의 짝에서 쓰임이 적절합니다. → 처방: 두 낱말이 문맥에서 서로 짝을 이루는 개념인지 확인하세요.\n② 진단: ⓑ ‘upward’는 위로 향하는 함의 환경을 가리키므로, ‘downward and upward entailments’의 짝에서 쓰임이 적절합니다. → 처방: 앞뒤에 나란히 놓인 낱말이 서로 반대되는 개념인지 살펴보세요.\n③ 진단: ⓒ ‘negative’는 ‘negative polarity items’에서 부정 극성 항목을 가리키므로, 부정 극성 항목이 허용되는 환경을 설명하는 문맥에 맞습니다. → 처방: 낱말이 뒤따르는 용어와 함께 어떤 개념을 이루는지 확인하세요.\n⑤ 진단: ⓔ ‘Restricted’는 ‘Restricted Quantifier Notation’이라는 표제의 일부이며, 뒤이어 그 표기법을 써서 문장을 나타내라는 지시가 이어집니다. → 처방: 밑줄 낱말만 떼어 보지 말고 뒤따르는 표제와 지시까지 함께 읽으세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-04T19:14:00.295Z",
    "type": "주제문완성",
@@ -242,31 +267,6 @@
     "choices": [],
     "answer": 0,
     "explanation": "[모범답안] Right extends the prepositional expression on the nose into a larger prepositional phrase. On first merges with the DP the nose to form an intermediate projection, showing that right on the nose is a PP, not an adverbial phrase. [발문]\n제시문에서 right on the nose가 부사구가 아니라 전치사구로 분석되는 이유와 right의 역할을 영어로 서술하시오. 다음 조건을 모두 충족할 것.\n1. 40~55단어로 쓸 것.\n2. right가 on the nose를 더 큰 전치사 표현으로 확장한다는 내용을 포함할 것.\n3. on이 the nose와 결합해 중간 전치사 투사인 P-bar를 형성한다는 내용을 포함할 것.\n4. 두 표현 모두 cleft sentence의 초점 위치에 올 수 있다는 점과 부사 표현은 그 위치에 올 수 없다는 점을 근거로 제시할 것.\n\n[정답]\nBoth on the nose and right on the nose can occupy focus position in a cleft sentence, but adverbial expressions cannot. Therefore, right on the nose is a prepositional phrase, not an adverbial phrase. On first merges with the DP the nose to form the intermediate projection P-bar, and right extends on the nose into a larger prepositional expression.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 단어 수 170~174단어 충족(WORDLIMIT) · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관) / 단어 수 조건 심각 위반\n감점: 철자·어형 오류 1개당 −1(형식점 내), 조건 부분충족 −2, 단어 수 초과·미달 −2.\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
-   }
-  },
-  {
-   "ts": "2026-11-27T22:03:32.733Z",
-   "type": "전체문장배열",
-   "level": "중",
-   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
-    "passage": "① Hence the event structure is: (46) e = e1 → e2 : e1 = ‘the butler did something’\n② Unfortunately this is an entirely different set of \u0002-role assignments to what we have previously found.\n③ In the butler opened the door, there is an event involving the butler doing something and an event involving the door being open and clearly the first event causes the second.\n④ We concluded above that the theme \u0002-role is assigned to the specifier of a thematic verb, not its complement position.\n⑤ The agent, on the other hand, was assigned to the specifier of a light verb taking a VP complement.\n⑥ If we are to maintain the UTAH, either the structure in (45) is inaccurate, or our analyses of unaccusative and light verbs is.\n⑦ Yet the event structure expressed here is not simple.\n⑧ Moreover, the structure of the VP in (45) is simple, in comparison to that of verbal complexes involving light verbs, as in (32), for example.",
-    "choices": [
-     "④-②-⑤-⑥-⑧-⑦-③-①",
-     "②-④-⑤-⑧-⑥-⑦-③-①",
-     "②-④-⑤-⑥-⑧-⑦-①-③",
-     "②-④-⑤-⑥-⑧-③-⑦-①",
-     "②-④-⑤-⑥-⑧-⑦-③-①"
-    ],
-    "answer": 5,
-    "explanation": "정답 배열은 ②-④-⑤-⑥-⑧-⑦-③-①. 흐름: ② → ④ → ⑤ → ⑥ → ⑧(Moreover) → ⑦ → ③ → ① — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: ④의 ‘앞에서 내린 결론’을 먼저 제시하고 ②의 ‘전혀 다른 배역 배정’을 뒤에 두어, 대조의 대상이 앞서 나왔다는 점을 놓쳤습니다. → 처방: ‘이전 결론과 다르다’처럼 앞 내용을 받아 가리키는 말을 찾아, 그 내용이 먼저 나오도록 배열하세요.\n② 진단: ⑧의 ‘더욱이’가 앞 내용을 보태는 말인데, ⑥보다 먼저 두어 구조가 부정확하다는 문제 제기보다 덧붙임이 앞서게 했습니다. → 처방: 덧붙임을 나타내는 말을 표시하고, 그 앞에 무엇을 보태는지 확인해 순서를 정하세요.\n③ 진단: ①의 사건 구조를 ③의 구체적인 사건 설명보다 먼저 두어, ‘the event structure is’가 뒤에서 풀어 설명할 내용을 앞질렀습니다. → 처방: ‘다음과 같다’처럼 뒤에 설명이나 풀이가 이어지는 표현은 그 풀이보다 앞에 놓으세요.\n④ 진단: ③의 ‘the butler opened the door’ 사례를 ⑦의 ‘여기에 표현된 사건 구조’를 소개하는 문장보다 앞세워, 사례가 가리키는 대상이 먼저 제시되어야 한다는 흐름을 놓쳤습니다. → 처방: ‘여기에’가 가리키는 사건 구조를 먼저 제시한 뒤 그 구조를 보여 주는 사례를 이어 붙이세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
    }
   }
  ]
