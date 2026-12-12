@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-11T09:50:02.878Z",
+ "updated": "2026-12-12T03:29:09.082Z",
  "samples": [
+  {
+   "ts": "2026-12-12T03:29:08.827Z",
+   "type": "어휘(밑줄)",
+   "level": "중",
+   "audit": "정답위치 코드생성됨(치환·밑줄 코드처리·문장분산·담화근거 해설) · 어휘 위치검증 통과",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 밑줄 친 ⓐ~ⓔ 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "Given that all hell can serve only as the subject of ⓐ<u>break</u> loose in the relevant idiom in (iv), it is clear that we could not analyse tend as a control predicate in (iv) and ⓑ<u>render</u> that all hell originates as the subject of ⓒ<u>tend</u> and PRO as the subject of break loose, since this would violate the requirement that all hell can occur only as the subject of break loose and conversely that break loose can only have the subject all hell (in the relevant idiom). By contrast, if tend is a ⓓ<u>raising</u> predicate, we can claim that all hell originates as the subject of break loose and then raises up to become the subject of the (null T constituent in the) tend clause. Furthermore, tend preserves truth-functional equivalence under passivisation, as we can see from the fact that (v) and (vi) are truth-functionally ⓔ<u>equivalent</u>:",
+    "choices": [
+     "ⓐ",
+     "ⓑ",
+     "ⓒ",
+     "ⓓ",
+     "ⓔ"
+    ],
+    "answer": 2,
+    "explanation": "정답 ⓑ: 문맥상 'claim'가 와야 하는데 'deny'가 쓰여 부적절하다 — 앞에서는 control 분석이 all hell 과 break loose 사이의 고정된 주어 관계를 위반한다고 하고, 뒤에서는 raising 분석이 그 관계를 유지한다고 대조하므로, 그 분석을 주장하는 흐름이 이어져야 한다.. [극성] 정답=raising 분석을 주장함 ↔ 오답=raising 분석을 부정함\n[오답 진단·처방]\n① 진단: ⓐ를 골랐다면 ‘break loose’가 ‘all hell’의 주어로 쓰인다는 설명을 놓치고, ‘주어’와 ‘깨뜨리다’라는 낱말 뜻을 뒤섞었을 수 있어요. → 처방: 밑줄 낱말을 볼 때 먼저 지문에서 그 낱말이 맺는 문법 관계를 확인해요.\n③ 진단: ⓒ를 골랐다면 ‘tend’가 ‘조절 술어’로 분석될 수 없다는 설명을 놓치고, 뒤에서 ‘상승 술어’로 다루는 점과 혼동했을 수 있어요. → 처방: 낱말이 나오는 앞뒤 문장에서 그 낱말에 대해 내리는 판단이 무엇인지 짚어요.\n④ 진단: ⓓ를 골랐다면 ‘상승 술어’라는 설명을 부적절하다고 보아, ‘all hell’이 ‘break loose’의 주어로 시작해 ‘tend’절의 주어 자리로 옮겨 간다는 근거를 놓쳤을 수 있어요. → 처방: 설명에 제시된 주어의 처음 자리와 옮겨 간 자리를 순서대로 확인해요.\n⑤ 진단: ⓔ를 골랐다면 ‘동등한 참·거짓 값’이라는 설명을 놓치고, 수동문으로 바꾸어도 뜻의 참·거짓이 달라지지 않는다는 점을 놓쳤을 수 있어요. → 처방: 두 문장을 견줄 때는 수동문으로 바뀐 뒤에도 참·거짓이 같은지 확인해요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-10T18:25:04.814Z",
    "type": "네모어휘ABC",
@@ -248,31 +273,6 @@
     ],
     "answer": 4,
     "explanation": "(A)는 앞 내용과 '첨가' 관계로 Other, (B)는 '재진식' 관계로 Thus 가 알맞다. 나머지 선지는 논리 관계가 맞지 않는다.\n[오답 진단·처방]\n① 진단: (A)의 ‘Plexity-neutral triggers’와 같은 대상을 다시 가리키는 ‘Other triggers’는 맞지만, (B) 뒤는 앞의 예를 보태는 자리가 아니라 ‘Likewise’로 앞 사례와 나란한 사례를 잇는 자리라 ‘Moreover’로 관계를 오해했습니다. → 처방: 빈칸마다 앞뒤 문장이 같은 말을 되풀이하는지, 새 사례를 나란히 드는지 살펴 연결말의 쓰임을 맞추세요.\n② 진단: (A)의 ‘Plexity-neutral triggers’라는 대상을 다시 가리켜야 하는데, ‘Other triggers’를 예를 들기 위한 말로 읽어 빈칸에 넣었습니다. → 처방: 빈칸 앞뒤에서 가리키는 대상이 이어지는지 먼저 확인한 뒤, 대상이 바뀌지 않으면 같은 대상을 가리키는 말을 고르세요.\n③ 진단: (A)에서 ‘However triggers’라고 하면 뒤 설명이 앞의 ‘Plexity-neutral triggers’와 맞서는 듯 읽히지만, 지문은 그 특징을 그대로 설명하므로 ‘However’는 맞지 않습니다. → 처방: 연결말을 넣기 전에 앞뒤 내용이 맞서는지 이어지는지 따져, 맞서는 내용이 없으면 맞섬을 나타내는 말을 빼세요.\n⑤ 진단: (A)의 빈칸에는 ‘Plexity-neutral triggers’를 가리키는 말이 필요하지만, ‘To put it simply’는 앞 내용을 쉽게 다시 말할 때 쓰는 말이라 지문의 문장 짜임과 맞지 않습니다. → 처방: 빈칸에 들어갈 말이 뒤의 명사를 꾸미는지 먼저 살펴, 문장 짜임에 들어맞지 않는 말은 제외하세요.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-11-30T02:02:13.903Z",
-   "type": "연결어빈칸",
-   "level": "중",
-   "audit": "정답 코드생성됨(LLM 지정 연결어를 코드가 원문검증·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
-    "passage": "The ungrammaticality of sentences like *All hell wants to break loose can be attributed to the fact that want is a control predicate, and hence (in order to derive such a structure) it would be necessary to assume that all hell originates as the subject of want, and that break loose has a separate PRO subject of its own: but this would violate the requirement that (on its idiomatic use) all hell can only occur as the subject of break loose, and conversely break loose (in its idiomatic use) only allows all hell as its subject. ___(A)___, All hell seems to break loose is grammatical because seem is a raising predicate, and so all hell can originate as the subject of break loose and then be raised up to become the subject of the tense affix in T in the seem clause. ___(B)___ property which differentiates the two types of predicate is that raising predicates like seem preserve truth-functional equivalence under passivisation, so that (89a) below is synonymous with (89b):",
-    "choices": [
-     "That is …… To put it simply",
-     "By contrast …… A further",
-     "By contrast …… For example",
-     "By contrast …… That is",
-     "That is …… For instance"
-    ],
-    "answer": 2,
-    "explanation": "(A)는 앞 내용과 '대조' 관계로 By contrast, (B)는 '첨가' 관계로 A further 가 알맞다. 나머지 선지는 논리 관계가 맞지 않는다.\n[오답 진단·처방]\n① 진단: ‘That is’는 앞의 설명을 다시 풀어 말할 때 쓰이지만, ‘All hell wants to break loose’는 문법에 맞지 않고 ‘All hell seems to break loose’는 문법에 맞다는 대조를 놓쳤습니다. → 처방: 빈칸 앞뒤 문장의 문법성이나 뜻이 서로 맞서는지 먼저 살피고, 맞서면 대조를 나타내는 말을 고르세요.\n③ 진단: (A)의 대조는 알아차렸지만, (B) 뒤의 ‘property which differentiates the two types of predicate’는 두 술어의 차이를 새로 덧붙이는 말인데 ‘For example’로 예를 드는 말과 혼동했습니다. → 처방: 빈칸 뒤 문장이 앞 내용을 풀어 쓰는지, 예를 드는지, 새 차이를 더하는지 살펴 연결말을 고르세요.\n④ 진단: (A)의 대조는 알아차렸지만, (B)의 ‘property which differentiates the two types of predicate’가 앞의 설명을 바꿔 말하는 것이 아니라 추가 성질을 제시한다는 점을 놓쳤습니다. → 처방: 빈칸 뒤 문장에 ‘또 다른 성질’처럼 새 정보가 나오는지 확인하고, 다시 말하기와 추가하기를 구분하세요.\n⑤ 진단: (A)에서 두 문장의 문법성이 대조된다는 점을 놓쳐 ‘That is’를 골랐고, (B)에서도 추가 성질을 예로 드는 말과 혼동했습니다. → 처방: 각 빈칸의 앞뒤 문장을 따로 읽어 관계를 정리한 뒤, 대조·덧붙임·예시 가운데 알맞은 관계를 골라 넣으세요.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
    }
   }
  ]
