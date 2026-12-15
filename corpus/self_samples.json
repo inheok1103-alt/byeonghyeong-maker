@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-14T15:47:07.925Z",
+ "updated": "2026-12-15T12:48:15.130Z",
  "samples": [
+  {
+   "ts": "2026-12-15T12:48:14.762Z",
+   "type": "전체문장배열",
+   "level": "중",
+   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
+    "passage": "① And in (3)–(5) the adverbs so , quite and much intensify the strings fond of coﬀ ee , in agreement and faster than me , respectively.\n② Th us, in (1) we could say that not adds something to the sequence destroy the garden : it negates it.\n③ Unlike Complements, these seem to relate not so much to the Head, but to the Head and Complement taken together.\n④ ’, and the answer would be ‘destroy the garden’.\n⑤ What about the elements that immediately precede the Heads, such as not , an , so , quite and much in (1)–(5)?\n⑥ We will say that the elements that precede the Head in (1)–(5) specify the Head + Complement sequence; thus, we will refer to them as Speciﬁ ers (abbreviated as ‘Spec’).\n⑦ Of course, this can only be a partial representation of the structure of phrases like those in (1)–(5).\n⑧ We can ask the question: ‘what did the defendants not do?\n⑨ In (2) the determinative an relates to the sequence analysis of the sentence , not just to the Head.",
+    "choices": [
+     "⑦-③-⑥-⑧-④-⑤-②-⑨-①",
+     "⑦-⑤-③-②-⑧-④-⑨-⑥-①",
+     "⑤-⑦-③-②-⑧-④-⑨-①-⑥",
+     "⑦-⑥-②-④-③-⑨-①-⑤-⑧",
+     "⑦-⑤-③-②-⑧-④-⑨-①-⑥"
+    ],
+    "answer": 5,
+    "explanation": "정답 배열은 ⑦-⑤-③-②-⑧-④-⑨-①-⑥. 흐름: ⑦ → ⑤ → ③ → ② → ⑧ → ④ → ⑨ → ① → ⑥ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-12T19:47:51.908Z",
    "type": "전체문장배열",
@@ -254,25 +275,6 @@
     ],
     "answer": 5,
     "explanation": "정답 조합: (A) loosely - (B) weak - (C) earlier. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-01T19:31:52.000Z",
-   "type": "주제문완성",
-   "level": "중",
-   "audit": "서술형 단어수 16 실측·발문 동기화",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 핵심 내용(필자의 주장·요지)을 영어 한 문장으로 서술하시오.\n〈조건〉 다음 단어를 반드시 포함할 것: 'encompasses', 'predicate', 'extension' / 14~18단어로 쓸 것",
-    "passage": "",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] A predicate’s extension comprises its actual instances, while its intension encompasses all instances across possible worlds.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 단어 수 14~18단어 충족(WORDLIMIT) · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관) / 단어 수 조건 심각 위반\n감점: 철자·어형 오류 1개당 −1(형식점 내), 조건 부분충족 −2, 단어 수 초과·미달 −2.\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
    }
   }
  ]
