@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-17T00:15:45.697Z",
+ "updated": "2026-12-17T06:01:36.252Z",
  "samples": [
+  {
+   "ts": "2026-12-17T06:01:35.787Z",
+   "type": "연결어빈칸",
+   "level": "중",
+   "audit": "정답 코드생성됨(원문 연결어 탐지·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
+    "passage": "___(A)___, neither grammatical categories nor constructional taxonomies are good at capturing the full range of grammatical generalizations. First, as argued in §3, different constructions on the whole do not describe the same grammatical category, that is, the distributions defined by the relevant roles in the constructions are not the same. The same can be observed in the taxonomic hierarchy of constructions. ___(B)___, tickle is a Transitive Verb, while die is an Intransitive Verb; that is, [Sbj tickle Obj] and [Sbj die] are instances of the Transitive [Sbj TrVerb Obj] and Intransitive [Sbj IntrVerb] constructions respectively. But break can occur in either the Transitive or Intransitive Construction, and weigh occurs in the Transitive (Active) construction but not the Passive construction. Why are these all called Verbs, despite their distribution differences? Because they all also occur in another construction, the Morphological Verb construction, defined by occurrence in the Tense-Agreement inflectional construction (i.e. the Present Ø/-s alternation and the Past -ed morpheme).",
+    "choices": [
+     "Furthermore …… For example",
+     "However …… For example",
+     "Moreover …… Consequently",
+     "However …… As a result",
+     "Instead …… As a result"
+    ],
+    "answer": 2,
+    "explanation": "(A)는 앞 문장에 이어 앞뒤 내용이 서로 상반되므로 '대조'의 However가, (B)는 앞의 일반 진술을 구체적 예로 뒷받침하므로 '예시'의 For example가 알맞다. 나머지 선지는 이 논리 관계와 맞지 않아 오답이다.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-15T12:48:14.762Z",
    "type": "전체문장배열",
@@ -250,31 +275,6 @@
     "choices": [],
     "answer": 0,
     "explanation": "[모범답안] Texts achieve coherence by meaningfully linking situations, a crucial ability in producing and understanding discourse.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 형식·표현 준수 · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관)\n감점: 철자·어형 오류 1개당 −1(형식점 내).\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
-   }
-  },
-  {
-   "ts": "2026-12-03T18:17:05.190Z",
-   "type": "네모어휘ABC",
-   "level": "중",
-   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
-    "passage": "Cognitive English Grammar 54 3.3.2 Degrees of conceptual and grammatical integration There are many gradations in how (A) [loosely / tightly] or tightly two situations are integrated. A (B) [weak / strong] conceptual link between two situations is matched by a weak grammatical link and typically ﬁnds expression in juxtaposition. According to the principle of conceptual distance, juxtaposed sentences are separated from each other and constitute independent grammatical units. Their separation is clearly signalled by falling intonation and an intonation break in spoken language, as in the juxtaposed sentences “I saw the burglar ↘∥ He ran away”. In written language, juxtaposition is marked by a full stop. The temporal relation between juxtaposed sentences is not explicitly stated, but is inferable from the principle of sequential order: the ﬁrst sentence denotes the (C) [later / earlier] event, the second sentence the later event. When the order of the sentences is reversed, as in (13), their temporal order changes too. (13) a. I saw the burglar. He ran away.",
-    "choices": [
-     "(A) loosely - (B) strong - (C) later",
-     "(A) tightly - (B) weak - (C) earlier",
-     "(A) loosely - (B) weak - (C) later",
-     "(A) loosely - (B) strong - (C) earlier",
-     "(A) loosely - (B) weak - (C) earlier"
-    ],
-    "answer": 5,
-    "explanation": "정답 조합: (A) loosely - (B) weak - (C) earlier. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
