@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-20T06:30:56.487Z",
+ "updated": "2026-12-20T13:28:16.505Z",
  "samples": [
+  {
+   "ts": "2026-12-20T13:28:16.009Z",
+   "type": "전체문장배열",
+   "level": "중",
+   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
+    "passage": "① This supports the assumption that the non-finite complement clause of a verb like believe has an IP status and is not a full CP.\n② Given that clauses are normally CPs, a clause which only has an IP status is an exception.\n③ Below are a few examples of exceptional verbs: (15) a the sheriff expects [the outlaws to be in hiding]\n④ Finally the process of assigning Case to the subject of an exceptional clause is sometimes called Exceptional Case Marking, or ECM for short.\n⑤ But if neither VP nor IP is a barrier to government, then we expect that the Case marking relationship depicted in (12) should be perfectly possible.\n⑥ There is no reason however to believe that any element can assign Case from outside a CP to any element within the CP and indeed it is a standard assumption that CP does count as a barrier to government.\n⑦ Hence, such clauses are known as exceptional clauses and the verbs which take exceptional clauses as their complements, i.e. verbs like believe, are known as exceptional verbs.",
+    "choices": [
+     "⑤-①-⑥-②-⑦-④-③",
+     "⑤-⑥-②-①-⑦-④-③",
+     "⑥-⑤-①-②-⑦-④-③",
+     "⑤-⑥-①-②-⑦-④-③",
+     "⑤-②-①-④-③-⑦-⑥"
+    ],
+    "answer": 4,
+    "explanation": "정답 배열은 ⑤-⑥-①-②-⑦-④-③. 흐름: ⑤(But) → ⑥ → ①(This) → ② → ⑦ → ④(Finally) → ③ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-19T21:28:37.699Z",
    "type": "전체문장배열",
@@ -256,31 +281,6 @@
     ],
     "answer": 5,
     "explanation": "정답 조합: (A) infinitive subject - (B) complementiser - (C) for-deletion. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: ‘the accusative subject them’과 ‘for-clause’를 보고 주어의 형태를 확인하지 않아, 동사 want 뒤 절의 주어인 him 을 ‘infinitive subject’로 본 점은 맞지만 (C)에서 ‘for-deletion’을 ‘for-preservation’으로 뒤집어 읽었습니다. 지문은 want 바로 뒤에서 for 가 ‘null spellout’이 된다고 설명합니다. → 처방: want 바로 뒤에서 for 가 겉으로 드러나지 않는다는 설명을 찾아 (C)가 for-deletion 인지 확인하세요.\n② 진단: ‘the complementiser for’라는 표현을 놓쳐 (B)를 ‘non-complementiser’로 판단했고, ‘for-clause’를 유한절로 여겨 (A)를 ‘finite subject’로 골랐습니다. 지문은 him 에 대격을 주는 요소를 complementiser for 라고 밝힙니다. → 처방: 각 빈칸을 고를 때 바로 뒤의 근거 표현을 찾아, 주어의 절 형태와 for 의 문법 구실을 따로 확인하세요.\n③ 진단: ‘the accusative subject them’을 근거로 주어가 유한절에 있다고 혼동해 (A)를 ‘finite subject’로 골랐고, want 뒤에서 for 가 사라진다는 설명도 놓쳐 (C)를 ‘for-preservation’으로 판단했습니다. → 처방: them 이 나오는 다른 절의 설명과 him 이 속한 절의 설명을 구분하고, want 바로 뒤의 for 가 발음되지 않는다는 대목을 확인하세요.\n④ 진단: him 이 for 절의 주어라는 점은 파악했지만, ‘the complementiser for’라는 명시적 표현을 놓쳐 (B)를 ‘non-complementiser’로 골랐습니다. → 처방: 빈칸을 채운 뒤 지문의 ‘the complementiser for’와 선택한 낱말이 서로 맞는지 대조하세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-05T01:52:32.090Z",
-   "type": "어휘(밑줄)",
-   "level": "중",
-   "audit": "정답위치 코드생성됨(치환·밑줄 코드처리·문장분산·담화근거 해설) · 어휘 위치검증 통과",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 밑줄 친 ⓐ~ⓔ 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
-    "passage": "Page 89 The ⓐ<u>downward</u> and ⓑ<u>upward</u> entailments are summarized in (47). The environments which allow ⓒ<u>negative</u> polarity items were listed in (44), repeated here in (48). As we see, the NPI licensing environments are ⓓ<u>approximately</u> the downward-entailing environments, as predicted. EXERCISES (A) ⓔ<u>Restricted</u> Quantifier Notation: Basic Review Using restricted quantifier notation, give the formulae for the sentences below. Example: John photographed every model that Bill hired. [Every x: MODEL(x) & HIRE(b, x)] PHOTOGRAPH(j, x) Anne has read most books on psychoanalysis. Few who knew him supported Baxter. Some students who heard both concerts were interviewed by Holmes. Morris showed Jane every fingerprint he dusted. Marcia peeled and quartered three apples. Most travellers entering or leaving Australia visit Sydney. Ramòn signs every sculpture he makes. Marcia and Clive ate four apples each. Jones restored and sold several valuable paintings. Most bulbs will not grow if they are dry. (B) Two Quantifiers: Scopal Ambiguity Using restricted quantifier notation, give the two representations for each sentence below and indicate their meanings. < previous page page_89 next page >",
-    "choices": [
-     "ⓐ",
-     "ⓑ",
-     "ⓒ",
-     "ⓓ",
-     "ⓔ"
-    ],
-    "answer": 4,
-    "explanation": "정답 ⓓ: 문맥상 'exactly'가 와야 하는데 'approximately'가 쓰여 부적절하다 — 앞 문장이 NPI 허용 환경과 하향 함의 환경을 동일시하고, 이어지는 “as predicted”가 그 일치를 예상된 결과로 연결하므로 두 환경의 일치 정도를 약화하지 않는 exactly 가 필요하다.. [극성] 정답=완전한 일치 ↔ 오답=근사적 일치\n[오답 진단·처방]\n① 진단: ⓐ ‘downward’는 아래로 향하는 함의 환경을 가리키므로, ‘downward and upward entailments’의 짝에서 쓰임이 적절합니다. → 처방: 두 낱말이 문맥에서 서로 짝을 이루는 개념인지 확인하세요.\n② 진단: ⓑ ‘upward’는 위로 향하는 함의 환경을 가리키므로, ‘downward and upward entailments’의 짝에서 쓰임이 적절합니다. → 처방: 앞뒤에 나란히 놓인 낱말이 서로 반대되는 개념인지 살펴보세요.\n③ 진단: ⓒ ‘negative’는 ‘negative polarity items’에서 부정 극성 항목을 가리키므로, 부정 극성 항목이 허용되는 환경을 설명하는 문맥에 맞습니다. → 처방: 낱말이 뒤따르는 용어와 함께 어떤 개념을 이루는지 확인하세요.\n⑤ 진단: ⓔ ‘Restricted’는 ‘Restricted Quantifier Notation’이라는 표제의 일부이며, 뒤이어 그 표기법을 써서 문장을 나타내라는 지시가 이어집니다. → 처방: 밑줄 낱말만 떼어 보지 말고 뒤따르는 표제와 지시까지 함께 읽으세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
