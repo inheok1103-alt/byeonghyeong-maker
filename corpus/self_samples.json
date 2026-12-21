@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-21T02:16:53.914Z",
+ "updated": "2026-12-21T09:04:08.546Z",
  "samples": [
+  {
+   "ts": "2026-12-21T09:02:45.414Z",
+   "type": "우리말해석",
+   "level": "중",
+   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] WEEK 30 DAY 5 REVIEW Because you are learning these new words in context, they will stay with you.",
+    "passage": "",
+    "choices": [],
+    "answer": 0,
+    "explanation": "[모범답안] MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
+   }
+  },
   {
    "ts": "2026-12-20T13:28:16.009Z",
    "type": "전체문장배열",
@@ -256,31 +275,6 @@
     ],
     "answer": 5,
     "explanation": "원문 전개 순서는 (C) - (B) - (A)이다. 각 단락의 지시어·연결어가 앞 내용을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: (A)의 ‘planned trip route’가 (C)의 itinerary 를 가리킨다는 점만 보고 (A)를 먼저 놓은 듯합니다. 그러나 (A)에는 ‘meaning other than what’s said’처럼 앞에서 뜻을 설명할 말도 있어, 글의 첫머리로 보기 어렵습니다. → 처방: 각 부분에서 앞말을 받아 설명하는 낱말을 찾아 이어 붙이세요.\n② 진단: (B)의 ‘itinerary’를 보고 (A)의 ‘planned trip route’와 바로 이어진다고 판단한 듯합니다. 하지만 (C)에서 ‘A closely related word is itinerary’라고 밝혀 itinerary 와 itinerant 의 관계를 먼저 잇고, (B)는 itinerary 의 쓰임을 보여 줍니다. → 처방: 낱말이 처음 소개되는 부분을 찾은 뒤, 그 낱말을 받아 주는 설명과 예를 차례로 놓으세요.\n③ 진단: (B)의 itinerary 예문 뒤에 (C)의 ‘A closely related word is itinerary’를 연결했을 수 있습니다. 하지만 (C)는 ‘ITINERANT’의 뜻과 예를 먼저 소개한 다음 itinerary 를 관련 낱말로 덧붙입니다. → 처방: 이어지는 부분의 첫 문장이 앞부분의 어떤 낱말을 받는지 확인하세요.\n④ 진단: (C)를 첫머리에 놓고 (A)의 ‘planned trip route’를 itinerary 설명으로 보았을 수 있습니다. 그러나 (C)는 itinerary 를 ‘A closely related word’로 뒤에 소개하므로, 그 설명과 예가 담긴 (B)가 (A)보다 먼저 와야 합니다. → 처방: ‘관련 낱말’처럼 뒤에 새 낱말을 예고하는 표현을 표시하고 그 낱말의 설명 순서를 맞추세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-06T10:31:03.099Z",
-   "type": "네모어휘ABC",
-   "level": "중",
-   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 정답-오답 근접(80%) — 복수정답 재검 권고 · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 3,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
-    "passage": "We can then say that the (A) [infinitive subject / finite subject] him is assigned accusative case by the (B) [non-complementiser / complementiser] for in structures like (67) in exactly the same way as the accusative subject them is assigned accusative case by the complementiser for in the bracketed complement clause in (64). (How case-marking works will be discussed in §3.9.) One way of accounting for why the complementiser isn’t overtly spelled out as for in structures like (67) is to suppose that it is given a null spellout (and thereby has its phonetic features deleted) when introducing the complement of a verb like want: we can accordingly refer to verbs like want as (C) [for-deletion / for-preservation] verbs. For speakers of varieties of English such as mine, for-deletion is obligatory when the for-clause immediately follows a verb like want, but cannot apply when the for-clause is separated from want in some way – as the examples below illustrate:",
-    "choices": [
-     "(A) infinitive subject - (B) complementiser - (C) for-preservation",
-     "(A) finite subject - (B) non-complementiser - (C) for-deletion",
-     "(A) finite subject - (B) complementiser - (C) for-preservation",
-     "(A) infinitive subject - (B) non-complementiser - (C) for-deletion",
-     "(A) infinitive subject - (B) complementiser - (C) for-deletion"
-    ],
-    "answer": 5,
-    "explanation": "정답 조합: (A) infinitive subject - (B) complementiser - (C) for-deletion. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: ‘the accusative subject them’과 ‘for-clause’를 보고 주어의 형태를 확인하지 않아, 동사 want 뒤 절의 주어인 him 을 ‘infinitive subject’로 본 점은 맞지만 (C)에서 ‘for-deletion’을 ‘for-preservation’으로 뒤집어 읽었습니다. 지문은 want 바로 뒤에서 for 가 ‘null spellout’이 된다고 설명합니다. → 처방: want 바로 뒤에서 for 가 겉으로 드러나지 않는다는 설명을 찾아 (C)가 for-deletion 인지 확인하세요.\n② 진단: ‘the complementiser for’라는 표현을 놓쳐 (B)를 ‘non-complementiser’로 판단했고, ‘for-clause’를 유한절로 여겨 (A)를 ‘finite subject’로 골랐습니다. 지문은 him 에 대격을 주는 요소를 complementiser for 라고 밝힙니다. → 처방: 각 빈칸을 고를 때 바로 뒤의 근거 표현을 찾아, 주어의 절 형태와 for 의 문법 구실을 따로 확인하세요.\n③ 진단: ‘the accusative subject them’을 근거로 주어가 유한절에 있다고 혼동해 (A)를 ‘finite subject’로 골랐고, want 뒤에서 for 가 사라진다는 설명도 놓쳐 (C)를 ‘for-preservation’으로 판단했습니다. → 처방: them 이 나오는 다른 절의 설명과 him 이 속한 절의 설명을 구분하고, want 바로 뒤의 for 가 발음되지 않는다는 대목을 확인하세요.\n④ 진단: him 이 for 절의 주어라는 점은 파악했지만, ‘the complementiser for’라는 명시적 표현을 놓쳐 (B)를 ‘non-complementiser’로 골랐습니다. → 처방: 빈칸을 채운 뒤 지문의 ‘the complementiser for’와 선택한 낱말이 서로 맞는지 대조하세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
