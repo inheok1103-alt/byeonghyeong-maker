@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-21T19:07:34.229Z",
+ "updated": "2026-12-22T01:33:40.406Z",
  "samples": [
+  {
+   "ts": "2026-12-22T01:33:14.715Z",
+   "type": "글의순서",
+   "level": "중",
+   "audit": "정답 코드생성됨(분할·셔플을 코드가 수행) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "Error Standard X Where you are going?\n\n(A) In order to form these wh- questions correctly, the speaker has to do two things. First, move the wh- word to the front of the sentence, and then invert the helping verb and the subject noun phrase. The speaker was able to perform the ﬁ rst task—moving the wh- word to the front of the sentence—but was not able to simultaneously perform the second task of inverting the subject and the helping verb. Clearly, it was one task too many for the speaker to manage at the same time. Here is a second group of errors of a similar nature:\n\n(B) What have they done? X Why he can’t come, too? Why can’t he come, too? The problem in all the erroneous examples is that the speaker was not able to handle two inversions at the same time.\n\n(C) Where are you going? X When they will be back? When will they be back? X What they have done?",
+    "choices": [
+     "(A) - (C) - (B)",
+     "(B) - (A) - (C)",
+     "(B) - (C) - (A)",
+     "(C) - (A) - (B)",
+     "(C) - (B) - (A)"
+    ],
+    "answer": 5,
+    "explanation": "원문 전개 순서는 (C) - (B) - (A)이다. 각 단락의 지시어·연결어가 앞 내용을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-21T09:02:45.414Z",
    "type": "우리말해석",
@@ -250,31 +275,6 @@
     "choices": [],
     "answer": 0,
     "explanation": "[모범답안] Chomsky’s light-verb analysis explains how transitive and unergative predicates derive their structures, including why certain objects do not move within VP.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 단어 수 19~23단어 충족(WORDLIMIT) · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관) / 단어 수 조건 심각 위반\n감점: 철자·어형 오류 1개당 −1(형식점 내), 조건 부분충족 −2, 단어 수 초과·미달 −2.\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
-   }
-  },
-  {
-   "ts": "2026-12-06T19:21:41.772Z",
-   "type": "글의순서",
-   "level": "중",
-   "audit": "정답 코드생성됨(분할·셔플을 코드가 수행) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
-    "passage": "Note carefully the pronunciation of both words.\n\n(A) planned trip route 4. examining one’s feelings 7. meaning other than what’s said 8. moving from place to place 9.\n\n(B) • The tour guide handed the travelers an itinerary of the tour bus route so they would know what to expect throughout the day. Quick Quiz #53 Match each word in the first column with its definition in the second column. Check your answers here. insulting speech 3.\n\n(C) ITINERANT (eye TIN ur unt) adj moving from place to place • The life of a traveling salesman is an itinerant one. • The itinerant junk dealer passes through our neighborhood every month or so, pulling his wagon of odds and ends. • The international banker’s itinerant lifestyle began to seem less glamorous to her after her first child was born. A closely related word is itinerary, which is the planned route or schedule of a trip.",
-    "choices": [
-     "(A) - (C) - (B)",
-     "(B) - (A) - (C)",
-     "(B) - (C) - (A)",
-     "(C) - (A) - (B)",
-     "(C) - (B) - (A)"
-    ],
-    "answer": 5,
-    "explanation": "원문 전개 순서는 (C) - (B) - (A)이다. 각 단락의 지시어·연결어가 앞 내용을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: (A)의 ‘planned trip route’가 (C)의 itinerary 를 가리킨다는 점만 보고 (A)를 먼저 놓은 듯합니다. 그러나 (A)에는 ‘meaning other than what’s said’처럼 앞에서 뜻을 설명할 말도 있어, 글의 첫머리로 보기 어렵습니다. → 처방: 각 부분에서 앞말을 받아 설명하는 낱말을 찾아 이어 붙이세요.\n② 진단: (B)의 ‘itinerary’를 보고 (A)의 ‘planned trip route’와 바로 이어진다고 판단한 듯합니다. 하지만 (C)에서 ‘A closely related word is itinerary’라고 밝혀 itinerary 와 itinerant 의 관계를 먼저 잇고, (B)는 itinerary 의 쓰임을 보여 줍니다. → 처방: 낱말이 처음 소개되는 부분을 찾은 뒤, 그 낱말을 받아 주는 설명과 예를 차례로 놓으세요.\n③ 진단: (B)의 itinerary 예문 뒤에 (C)의 ‘A closely related word is itinerary’를 연결했을 수 있습니다. 하지만 (C)는 ‘ITINERANT’의 뜻과 예를 먼저 소개한 다음 itinerary 를 관련 낱말로 덧붙입니다. → 처방: 이어지는 부분의 첫 문장이 앞부분의 어떤 낱말을 받는지 확인하세요.\n④ 진단: (C)를 첫머리에 놓고 (A)의 ‘planned trip route’를 itinerary 설명으로 보았을 수 있습니다. 그러나 (C)는 itinerary 를 ‘A closely related word’로 뒤에 소개하므로, 그 설명과 예가 담긴 (B)가 (A)보다 먼저 와야 합니다. → 처방: ‘관련 낱말’처럼 뒤에 새 낱말을 예고하는 표현을 표시하고 그 낱말의 설명 순서를 맞추세요.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
    }
   }
  ]
