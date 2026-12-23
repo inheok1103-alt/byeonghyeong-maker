@@ -1,16 +1,11 @@
 {
- "updated": "2026-12-23T02:33:06.243Z",
+ "updated": "2026-12-23T10:16:00.373Z",
  "latest": {
-  "at": "2026-12-23T02:33:06.242Z",
-  "atKST": "2026-12-23 11:33 KST",
-  "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 0개 · 검증샘플 0개 · 회의 0건",
+  "at": "2026-12-23T10:16:00.373Z",
+  "atKST": "2026-12-23 19:16 KST",
+  "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 0개 · 검증샘플 1개 · 회의 0건",
   "newRules": [],
   "research": [
-   {
-    "cat": "자가학습",
-    "topic": "네모어휘ABC",
-    "summary": "생성 실패(키가드 폐기 포함)"
-   },
    {
     "cat": "자가학습",
     "topic": "필자주장",
@@ -18,13 +13,18 @@
    },
    {
     "cat": "자가학습",
-    "topic": "전체문장배열",
+    "topic": "어법(밑줄)",
     "summary": "생성 실패(키가드 폐기 포함)"
    },
    {
     "cat": "자가학습",
-    "topic": "서술형(자유)",
+    "topic": "요지",
     "summary": "생성 실패(키가드 폐기 포함)"
+   },
+   {
+    "cat": "자가학습",
+    "topic": "우리말해석",
+    "summary": "패널 점수 0 · 기준 통과"
    }
   ],
   "corpusResearch": [],
@@ -35,9 +35,17 @@
    "colloc": 4000,
    "samplesStored": 12
   },
-  "sample": null
+  "sample": {
+   "type": "우리말해석",
+   "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] If how were in spec-ForceP, we would be unable to account for the observation that it follows the boldprinted topic phrase in (16a), given Rizzi’s assumption that ForceP is always the highest projection in a split CP.",
+   "answer": 0
+  }
  },
  "history": [
+  {
+   "at": "2026-12-23T10:16:00.373Z",
+   "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 0개 · 검증샘플 1개 · 회의 0건"
+  },
   {
    "at": "2026-12-23T02:33:06.242Z",
    "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 0개 · 검증샘플 0개 · 회의 0건"
@@ -705,10 +713,6 @@
   {
    "at": "2026-10-27T23:07:46.530Z",
    "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 1개 · 검증샘플 0개 · 회의 2건"
-  },
-  {
-   "at": "2026-10-27T18:54:57.428Z",
-   "headline": "이번 시간: 유형 4개 연습 · 신규 규칙 0개 · 검증샘플 0개 · 회의 2건"
   }
  ]
 }

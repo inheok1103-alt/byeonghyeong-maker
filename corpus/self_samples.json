@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-23T02:33:06.239Z",
+ "updated": "2026-12-23T10:16:00.369Z",
  "samples": [
+  {
+   "ts": "2026-12-23T10:15:59.864Z",
+   "type": "우리말해석",
+   "level": "중",
+   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] If how were in spec-ForceP, we would be unable to account for the observation that it follows the boldprinted topic phrase in (16a), given Rizzi’s assumption that ForceP is always the highest projection in a split CP.",
+    "passage": "",
+    "choices": [],
+    "answer": 0,
+    "explanation": "[모범답안] 만약 우리가 spec-ForceP에 있었다면, 리치의 가정에 따르면 ForceP는 항상 분할 CP에서 가장 높은 투사이기 때문에 (16a)에서 굵은 글씨로 표시된 주제 구 뒤에 온다는 관찰 결과를 설명할 수 없을 것입니다.\n【출제의도】 지문의 핵심 내용을 우리말 한 문장으로 정확히 서술하는 이해·표현력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-22T01:33:14.715Z",
    "type": "글의순서",
@@ -260,21 +275,6 @@
     ],
     "answer": 1,
     "explanation": "정답 조합: (A) challenging - (B) enhance - (C) narrow. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n② 진단: ‘긴장을 푼 순간 창의적 해결책이 떠오른다’는 근거만 보고, 뒤의 ‘창의성을 높이려면’이라는 뜻을 거꾸로 읽어 ‘줄이다’를 골랐어요. → 처방: 빈칸 앞뒤의 뜻을 이어 읽고, 글쓴이가 창의성을 높이려는지 낮추려는지 먼저 확인하세요.\n③ 진단: ‘easy’를 골라 문제의 난이도를 놓쳤어요. 지문은 ‘어려운 문제의 해결책’이 긴장을 푼 순간 떠오른다고 말해요. → 처방: 빈칸 뒤에 설명이 이어지면 그 설명과 어울리는 낱말인지 확인하세요.\n④ 진단: ‘easy’를 골라 ‘창의적 해결책’만 보고, 해결해야 할 문제는 쉽다고 잘못 짐작했어요. 지문은 ‘technological problem for many years’라고 해요. → 처방: 문제에 오래 매달렸다는 표현을 찾아 문제의 난이도를 판단하세요.\n⑤ 진단: ‘narrow’를 골라 관심을 좁히는 것이 창의성을 돕는다고 보았어요. 하지만 글은 관련될 수 있는 다른 경험에도 주의를 기울이라고 해요. → 처방: 글에서 ‘whatever else you have encountered’처럼 경험의 범위를 넓히는 표현을 찾아 선택지와 견주세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-08T13:22:07.441Z",
-   "type": "주제문완성",
-   "level": "중",
-   "audit": "서술형 단어수 21 실측·발문 동기화",
-   "review": null,
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 핵심 내용(필자의 주장·요지)을 영어 한 문장으로 서술하시오.\n〈조건〉 다음 단어를 반드시 포함할 것: 'light-verb', 'transitive', 'unergative' / 19~23단어로 쓸 것",
-    "passage": "",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] Chomsky’s light-verb analysis explains how transitive and unergative predicates derive their structures, including why certain objects do not move within VP.\n[채점 루브릭] ① 내용 정확성 40% — 지문 근거·핵심 정보를 정확히 반영 · ② 조건·형식 35% — 단어 수 19~23단어 충족(WORDLIMIT) · ③ 어법·철자 25% — 문법·철자·구두점 정확(오류 1개당 감점)\n[0점 트리거] 무응답·백지 / 주제 완전 이탈(지문 무관) / 단어 수 조건 심각 위반\n감점: 철자·어형 오류 1개당 −1(형식점 내), 조건 부분충족 −2, 단어 수 초과·미달 −2.\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
    }
   }
  ]
