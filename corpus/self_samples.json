@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-24T11:37:49.108Z",
+ "updated": "2026-12-24T18:53:02.362Z",
  "samples": [
+  {
+   "ts": "2026-12-24T18:53:01.888Z",
+   "type": "밑줄함의",
+   "level": "중",
+   "audit": "⚠ 솔버 응답 없음(판정 보류)",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
+    "passage": "If A and B are identical, anything which is true of A is also true of B, and vice versa. Remember that the word identical here means ‘having the same identity’, and does not mean ‘having the same appearance’ as it does when we speak of <u>identical twins</u>. So A and B are identical means that A and B are one and the same thing. In this use Mohammed Ali and Cassius Clay are identical means ‘Mohammed Ali and Cassius Clay are one and the same person’. It appears to follow from Leibniz’ Law that if A = B, anything you can truly say about A can also be truly said about B: after all, whatever you say is said about exactly the same thing under another name. This assumption gives us an important rule of inference called the Principle of Substitutivity. (2) Principle of Substitutivity",
+    "choices": [
+     "Identical twins share the same appearance but have different identities, so they are not the same person.",
+     "Identical twins are exact copies of each other in every way.",
+     "Identical twins share the same appearance and are therefore the same person.",
+     "Identical twins always have identical personalities and preferences.",
+     "Identical twins have completely different appearances but identical personalities."
+    ],
+    "answer": 1,
+    "explanation": "밑줄 친 부분은 'Identical twins share the same appearance but have different identities, so they are not the same person.'을 함의한다.\n【출제의도】 밑줄 친 표현의 표면 의미가 아닌 문맥상 함축을 추론하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-24T03:23:49.609Z",
    "type": "어휘(밑줄)",
@@ -250,31 +271,6 @@
     ],
     "answer": 1,
     "explanation": "정답 조합: (A) similarities - (B) similar - (C) friendly. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n② 진단: “they are not otherwise very similar”라고 읽어야 하는데, “doesn’t hold up”을 근거로 (B)를 similar 로 고른 듯합니다. 이 말은 비유가 성립하지 않는다는 뜻이므로 앞의 설명과 맞지 않습니다. → 처방: 빈칸 뒤 문장까지 읽고, 선택한 낱말이 글의 설명과 서로 맞는지 확인하세요.\n③ 진단: “comparison”과 “similarity”라는 풀이를 놓쳐, (A)를 differences 로 고른 듯합니다. 지문은 비유가 사물 사이의 닮은 점을 가리킨다고 설명합니다. → 처방: 빈칸을 고르기 전에 핵심 낱말의 풀이를 찾아 뜻을 먼저 확인하세요.\n④ 진단: “not otherwise very different”로 읽어야 하는 (B)를 different 로 골라, 비유를 이루는 두 대상이 서로 다르다는 점과 혼동한 듯합니다. → 처방: 빈칸 앞뒤의 부정 표현을 표시하고, 문장 전체의 뜻에 맞춰 낱말을 고르세요.\n⑤ 진단: “comparison”과 “similarity”를 놓쳐 (A)를 differences 로 고르고, “That analogy doesn’t hold up”을 근거로 (C)를 hostile 로 고른 듯합니다. 하지만 (C)는 “amicable”의 풀이를 묻고 있습니다. → 처방: 각 빈칸이 어느 문장이나 낱말의 뜻을 묻는지 연결한 뒤, 그 근거에 맞는 낱말을 고르세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-10T03:14:13.282Z",
-   "type": "요약문AB",
-   "level": "중",
-   "audit": "정답 코드생성됨((A)(B) 쌍 코드 셔플) · ⚠ 정답-오답 근접(75%) — 복수정답 재검 권고 · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 5,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
-    "passage": "QUESTION WORD AUXILIARY SUBJECT Where do people meet? How does the radio work? What did the guerrillas say? An ordinary verb such as meet, work or say cannot come before the subject. NOT Where meet-people? and NOT How works-the-radio? The verb after the subject does not end in s or ed. NOT How-does-the-radio-works? and NOT What did-the-guerrillas-said? Question phrases Look at these question phrases with what and how. What time is your friend arriving? ~ Half past eight. What colour is your toothbrush? ~ Yellow. What kind of/What sort of club is it? ~ A nightclub. How old is your sister? ~ She's twenty. How often do you go out? ~ About once a week, usually. How far is the beach? ~ Only five minutes walk How long will the meeting last? ~ An hour or so, I expect. How many televisions have you got? ~ Three How much money did you spend? ~ About a hundred pounds. Guerillas: For our freedom. We can help them Very soon.\n\n─────────\n[요약문] In questions, the auxiliary precedes the subject, the main verb keeps its base form, and interrogative phrases ask about specific details such as time, amount, or distance.",
-    "choices": [
-     "(A) subject … (B) specific information",
-     "(A) support verb … (B) specific information",
-     "(A) main verb … (B) specific information",
-     "(A) support verb … (B) general opinion",
-     "(A) support verb … (B) every detail"
-    ],
-    "answer": 2,
-    "explanation": "(A) support verb / (B) specific information 가 글의 요지를 정확히 요약한다. 오답은 (A)나 (B) 중 하나 이상이 지문 논지와 어긋난다.\n[오답 진단·처방]\n① 진단: ‘subject’는 ‘주어’인데, 지문은 조동사가 주어 앞에 온다고 설명하므로 둘의 구실을 뒤바꾸어 읽은 것입니다. → 처방: 빈칸에 넣을 말을 찾을 때는 요약문의 설명과 지문 속 말의 구실이 서로 맞는지 확인하세요.\n③ 진단: ‘main verb’는 ‘본동사’로, 지문에서 주어 뒤에 놓이며 원형을 쓰는 말인데 이를 주어 앞에 오는 말과 혼동한 것입니다. → 처방: 지문에서 자리와 꼴을 각각 짚어, 주어 앞에 오는 말과 주어 뒤 본동사를 나누어 보세요.\n④ 진단: ‘general opinion’은 ‘일반적인 의견’이라는 뜻이지만, 지문은 ‘What time’, ‘How often’처럼 구체적인 내용을 묻는 말들을 보여 줍니다. → 처방: 예시 질문이 의견을 묻는지, 시간·횟수처럼 구체적인 내용을 묻는지 확인하세요.\n⑤ 진단: ‘every detail’은 ‘모든 세부 사항’이라는 뜻으로, 지문이 특정한 내용을 묻는다는 설명보다 범위를 지나치게 넓혔습니다. → 처방: 요약의 범위가 예시와 설명에 맞는지 살펴보고, ‘모든’처럼 범위를 넓히는 말은 근거가 있을 때만 고르세요.\n【출제의도】 지문 이해를 바탕으로 유형이 요구하는 사고(파악·추론·적용)를 수행하는 능력을 평가한다."
    }
   }
  ]
