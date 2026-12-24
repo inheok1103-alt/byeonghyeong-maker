@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-23T23:06:25.984Z",
+ "updated": "2026-12-24T03:23:49.912Z",
  "samples": [
+  {
+   "ts": "2026-12-24T03:23:49.609Z",
+   "type": "어휘(밑줄)",
+   "level": "중",
+   "audit": "정답위치 코드생성됨(치환·밑줄 코드처리·문장분산·담화근거 해설) · 어휘 위치검증 통과",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 밑줄 친 ⓐ~ⓔ 중, 문맥상 낱말의 쓰임이 적절하지 않은 것은?",
+    "passage": "ⓐ<u>PRO</u> has a split antecedent, in the sense that Mary and Paul are the joint antecedents of PRO (and indeed the pronoun they can have the same split antecedent interpretation in a sentence such as Mary proposed to Paul that they should become partners). We can formulate a further argument in support of positing a PRO subject in apparently ⓑ<u>subjectless</u> infinitive clauses in relation to the syntax of ⓒ<u>agreeable</u> nominals: these are ⓓ<u>nominal</u> (i.e. noun-containing) expressions used as the complement of a ⓔ<u>copular</u> (i.e. linking) verb such as be, become, remain (etc.) in expressions such as John was/became/remained my best friend, where the predicate nominal is my best friend, and the property of being/becoming/remaining my best friend is predicated of John. Predicate nominals of the relevant type have to agree in number with the subject of their own clause in copular constructions, as we see from examples such as the following:",
+    "choices": [
+     "ⓐ",
+     "ⓑ",
+     "ⓒ",
+     "ⓓ",
+     "ⓔ"
+    ],
+    "answer": 3,
+    "explanation": "정답 ⓒ: 문맥상 'predicate'가 와야 하는데 'agreeable'가 쓰여 부적절하다 — 정답 'predicate'는 문장 성분(주어 John)의 성질을 기술하는 역할(수식)이며, 앞선 'subjectless'와 'copular'과의 대조 구조에서 '성질 서술'의 방향이 뒤의 'agreeable'과는 정반대(부정/부적절)인 문맥 극성 차이 때문이다.. [극성] 정답=성질 서술/수식 ↔ 오답=일치/합의\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-23T10:15:59.864Z",
    "type": "우리말해석",
@@ -250,31 +275,6 @@
     ],
     "answer": 2,
     "explanation": "(A) support verb / (B) specific information 가 글의 요지를 정확히 요약한다. 오답은 (A)나 (B) 중 하나 이상이 지문 논지와 어긋난다.\n[오답 진단·처방]\n① 진단: ‘subject’는 ‘주어’인데, 지문은 조동사가 주어 앞에 온다고 설명하므로 둘의 구실을 뒤바꾸어 읽은 것입니다. → 처방: 빈칸에 넣을 말을 찾을 때는 요약문의 설명과 지문 속 말의 구실이 서로 맞는지 확인하세요.\n③ 진단: ‘main verb’는 ‘본동사’로, 지문에서 주어 뒤에 놓이며 원형을 쓰는 말인데 이를 주어 앞에 오는 말과 혼동한 것입니다. → 처방: 지문에서 자리와 꼴을 각각 짚어, 주어 앞에 오는 말과 주어 뒤 본동사를 나누어 보세요.\n④ 진단: ‘general opinion’은 ‘일반적인 의견’이라는 뜻이지만, 지문은 ‘What time’, ‘How often’처럼 구체적인 내용을 묻는 말들을 보여 줍니다. → 처방: 예시 질문이 의견을 묻는지, 시간·횟수처럼 구체적인 내용을 묻는지 확인하세요.\n⑤ 진단: ‘every detail’은 ‘모든 세부 사항’이라는 뜻으로, 지문이 특정한 내용을 묻는다는 설명보다 범위를 지나치게 넓혔습니다. → 처방: 요약의 범위가 예시와 설명에 맞는지 살펴보고, ‘모든’처럼 범위를 넓히는 말은 근거가 있을 때만 고르세요.\n【출제의도】 지문 이해를 바탕으로 유형이 요구하는 사고(파악·추론·적용)를 수행하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-09T11:35:09.855Z",
-   "type": "네모어휘ABC",
-   "level": "중",
-   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 2,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
-    "passage": "Ray English 지문 전문 · 원문 그대로 22번 요지 · M A I N P O I N T 경험의 폭과 창의성 요지 창의성을 높이려면 관심을 한 주제로 좁히지 말고 경험의 폭을 넓혀야 한다. 소재 창의성과 경험의 폭 Creativity and breadth of experience 주제 관심을 좁히지 말고 경험을 넓혀야 창의성이 자란다 Broad, not narrow, experience fuels creativity 제목 넓은 경험이 창의성을 키운다 Why Broad Experience Fuels Creativity 한눈에 어려운 문제의 창의적 해결책은 긴장을 푼 순간 떠오른다는 관찰에서 출발한다. 흔히 ‘한 주제로 관심을 좁히라’고 하지만, 글은 이를 뒤집어 ‘경험 의 폭 (breadth)을 넓히는 것이 창의성의 핵심’이라고 본다. 경험이 좁으면 상상력의 범위도 좁아져 해롭다는 것이다. 지문 전문 — 시험지 원문 Suppose you have been working on the solution to a (A) [challenging / easy] technological problem for many years. Let’s also suppose that you have been paying attention to whatever else you have encountered that might be related to the problem. In that case, chances are that creative solutions to the problem could suddenly pop up in your mind when you are relaxed. Such “eureka moments” (when great insights lead to discovery or invention) often take place at unexpected times. To (B) [diminish / enhance] spontaneous creativity, therefore, one must pay attention to the things that could potentially lead to valuable outcomes. This does not mean that you must (C) [narrow / broaden] down your interest to one specific topic. On the contrary, breadth of experience is the key to creativity. If your experience is limited to a narrow range of topics, then the scope of your imagination will likewise be narrow, which would be harmful to creativity. * spontaneous: 자연 발생적인 지문 전문 · 원문 그대로",
-    "choices": [
-     "(A) challenging - (B) enhance - (C) narrow",
-     "(A) challenging - (B) diminish - (C) broaden",
-     "(A) easy - (B) enhance - (C) narrow",
-     "(A) easy - (B) enhance - (C) broaden",
-     "(A) challenging - (B) diminish - (C) narrow"
-    ],
-    "answer": 1,
-    "explanation": "정답 조합: (A) challenging - (B) enhance - (C) narrow. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n② 진단: ‘긴장을 푼 순간 창의적 해결책이 떠오른다’는 근거만 보고, 뒤의 ‘창의성을 높이려면’이라는 뜻을 거꾸로 읽어 ‘줄이다’를 골랐어요. → 처방: 빈칸 앞뒤의 뜻을 이어 읽고, 글쓴이가 창의성을 높이려는지 낮추려는지 먼저 확인하세요.\n③ 진단: ‘easy’를 골라 문제의 난이도를 놓쳤어요. 지문은 ‘어려운 문제의 해결책’이 긴장을 푼 순간 떠오른다고 말해요. → 처방: 빈칸 뒤에 설명이 이어지면 그 설명과 어울리는 낱말인지 확인하세요.\n④ 진단: ‘easy’를 골라 ‘창의적 해결책’만 보고, 해결해야 할 문제는 쉽다고 잘못 짐작했어요. 지문은 ‘technological problem for many years’라고 해요. → 처방: 문제에 오래 매달렸다는 표현을 찾아 문제의 난이도를 판단하세요.\n⑤ 진단: ‘narrow’를 골라 관심을 좁히는 것이 창의성을 돕는다고 보았어요. 하지만 글은 관련될 수 있는 다른 경험에도 주의를 기울이라고 해요. → 처방: 글에서 ‘whatever else you have encountered’처럼 경험의 범위를 넓히는 표현을 찾아 선택지와 견주세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
