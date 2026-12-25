@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-24T23:33:48.890Z",
+ "updated": "2026-12-25T06:13:24.177Z",
  "note": "교사군집 코퍼스 연구 — 원서 197권 기반 규칙 지속 도출",
  "count": 60,
  "notes": [
+  {
+   "ts": "2026-12-25T06:12:39.597Z",
+   "focus": "CEFR 밴드를 활용한 난이도 조정",
+   "note": "CEFR 밴드 상승을 위한 어휘·구문 정교화: 코퍼스에서 확인된 'the' 지정사용, 'about' 전치사 전환, 'insistence' 명사화로 의미 명확화",
+   "rule": "CEFR B1→B2 난이도 상승을 위해, 의문문·서술어에서 'the' 지정사가 생략된 경우(예: 'people are hobbies to learn')를 반드시 'the'를 삽입하거나 'enjoy doing' 구조로 전환하여 명사화하고, 'for the following reasons'와 같은 고정관용 표현으로 이유 관계를 명시화한다.",
+   "sample": [
+    "old english",
+    "university press",
+    "noun phrase",
+    "past tense",
+    "present tense",
+    "new york"
+   ]
+  },
   {
    "ts": "2026-12-24T11:37:43.865Z",
    "focus": "원서 문체 패턴을 활용한 변형",
@@ -820,20 +834,6 @@
    "focus": "CEFR 밴드를 활용한 난이도 조정",
    "note": "시제 일치 오류와 부정문 중복 오류가 한국인 학습자에게 빈번하다는 점을 확인할 수 있다. 특히, 완료 시제와 부정사의 조합, 그리고 복수 주어의 단수 동사 사용에서 오류가 두드러진다.",
    "rule": "'완료 시제(present perfect/had gone) + 부정문(negation) 조합에서는 부정어(not/never)가 단일로만 사용되어야 하며, 복수 주어 뒤에는 동사가 복수형이어야 한다. 이 규칙을 적용하여 문장을 수정하라.",
-   "sample": [
-    "old english",
-    "university press",
-    "noun phrase",
-    "past tense",
-    "present tense",
-    "new york"
-   ]
-  },
-  {
-   "ts": "2026-09-02T09:46:10.511Z",
-   "focus": "실제 문법오류쌍(gec)을 활용한 어법 문항",
-   "note": "명사구 내 동일 범주의 명사들이 병렬 구조로 연결될 때, 관사나 한정사가 반복되어야 한다. 또한, 조동사 뒤 동사는 원형이어야 하며, 수동태 표현은 조동사+동사원형으로 축약된다.",
-   "rule": "명사구 내 병렬 구조에서 두 번째 이상의 명사가 반복될 경우, 반드시 관사(a/the/my 등)나 한정사(-s, -'s 등)를 반복하여 명사구의 통일성을 유지하라. 또한, 조동사(would/can/may 등)가 수동태를 대신할 경우, 동사원형을 사용하라.",
    "sample": [
     "old english",
     "university press",
