@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-27T01:38:06.786Z",
+ "updated": "2026-12-27T08:58:36.104Z",
  "samples": [
+  {
+   "ts": "2026-12-27T08:58:25.232Z",
+   "type": "요지",
+   "level": "중",
+   "audit": "검증 통과 · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 2,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 요지로 가장 적절한 것은?",
+    "passage": "",
+    "choices": [
+     "과거완료는 화자 시점과 보고된 사건의 기준 시점을 연결하고, 그 기준 시점에서 다시 사건의 시간으로 거슬러 올라가 양쪽 모두 과거 시제를 표현한다.",
+     "과거완료는 화자 시점에서 기준 시점까지의 시간 관계만을 규정한다.",
+     "과거완료는 화자 시점부터 사건의 시간까지 모든 시간을 포괄하는 미래 지향적 표현이다.",
+     "과거완료는 화자 시점과 사건의 시간만을 연결하며 중간 과정은 배제한다.",
+     "과거완료는 기준 시점에서 사건의 시간으로 거슬러 올라가 화자 시점의 보고된 사건을 규정한다."
+    ],
+    "answer": 1,
+    "explanation": "글의 핵심 논지는 'The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.'이며, 정답 선지가 이를 정확히 반영한다. 오답은 서로 다른 논리 오류(인과 전도·범위 축소·과잉 일반화·정도·빈도 왜곡)로 설계되어, 각기 한 지점에서만 논지와 어긋난다.\n[선지 분석] ① 정답 — 핵심 논지 반영 · ② 오답 — 원인과 결과를 뒤바꿈 · ③ 오답 — 지나치게 확대 해석 · ④ 오답 — 지나치게 확대 해석 · ⑤ 오답 — 정도·빈도를 왜곡\n【출제의도】 필자의 주장을 한 문장으로 요약·판단하는 능력을 평가한다. [핵심 논지: The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.]"
+   }
+  },
   {
    "ts": "2026-12-27T01:38:06.249Z",
    "type": "네모어휘ABC",
@@ -246,31 +271,6 @@
     ],
     "answer": 5,
     "explanation": "정답 배열은 ⑤-⑦-③-⑧-⑥-②-⑨-①-④. 흐름: ⑤ → ⑦ → ③ → ⑧ → ⑥ → ② → ⑨ → ① → ④ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-17T06:01:35.787Z",
-   "type": "연결어빈칸",
-   "level": "중",
-   "audit": "정답 코드생성됨(원문 연결어 탐지·빈칸화) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 1,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
-    "passage": "___(A)___, neither grammatical categories nor constructional taxonomies are good at capturing the full range of grammatical generalizations. First, as argued in §3, different constructions on the whole do not describe the same grammatical category, that is, the distributions defined by the relevant roles in the constructions are not the same. The same can be observed in the taxonomic hierarchy of constructions. ___(B)___, tickle is a Transitive Verb, while die is an Intransitive Verb; that is, [Sbj tickle Obj] and [Sbj die] are instances of the Transitive [Sbj TrVerb Obj] and Intransitive [Sbj IntrVerb] constructions respectively. But break can occur in either the Transitive or Intransitive Construction, and weigh occurs in the Transitive (Active) construction but not the Passive construction. Why are these all called Verbs, despite their distribution differences? Because they all also occur in another construction, the Morphological Verb construction, defined by occurrence in the Tense-Agreement inflectional construction (i.e. the Present Ø/-s alternation and the Past -ed morpheme).",
-    "choices": [
-     "Furthermore …… For example",
-     "However …… For example",
-     "Moreover …… Consequently",
-     "However …… As a result",
-     "Instead …… As a result"
-    ],
-    "answer": 2,
-    "explanation": "(A)는 앞 문장에 이어 앞뒤 내용이 서로 상반되므로 '대조'의 However가, (B)는 앞의 일반 진술을 구체적 예로 뒷받침하므로 '예시'의 For example가 알맞다. 나머지 선지는 이 논리 관계와 맞지 않아 오답이다.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
    }
   }
  ]
