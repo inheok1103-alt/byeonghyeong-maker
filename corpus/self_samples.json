@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-26T21:59:35.346Z",
+ "updated": "2026-12-27T01:38:06.786Z",
  "samples": [
+  {
+   "ts": "2026-12-27T01:38:06.249Z",
+   "type": "네모어휘ABC",
+   "level": "중",
+   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 3,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
+    "passage": "How to calculate credits for classes taken in a community colleges is another (A) [issue / solution] that we must consider. ✓ Another issue that we must consider is how to calculate credits for classes taken in a community college. Here’s the point: So far, we have identified three main (B) [rules / principles] of clarity. Two are about sentences: • Make main characters the subjects of sentences. • Make important actions verbs. The third is about sentences as well, but it also explains how sentences flow together: • Put old information before new information. These principles usually complement one another, but if you have to choose among them, favor the third. The way you ­organize old and new information determines how ­(C) [fragmented / cohesive] readers will find your writing. And for readers, a passage’s overall cohesion trumps the clarity of individual sentences.",
+    "choices": [
+     "(A) solution - (B) rules - (C) fragmented",
+     "(A) issue - (B) principles - (C) cohesive",
+     "(A) solution - (B) rules - (C) cohesive",
+     "(A) solution - (B) principles - (C) cohesive",
+     "(A) issue - (B) rules - (C) cohesive"
+    ],
+    "answer": 2,
+    "explanation": "정답 조합: (A) issue - (B) principles - (C) cohesive. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: (A) solution 로 오독해 어색함을 감지함 → 처방: (A)는 문맥상 'consider(고려해야 할) something'이므로 issue 가 적절함\n③ 진단: (B) rules 로 오독해 경직된 문체로 이어짐 → 처방: (B)는 'clarity 의 three main ~'이므로 abstract 한 principles 가 적절함\n④ 진단: (A) solution, (B) rules, (C) cohesive 모두 부분적으로 맞으나 조합 오류 → 처방: 세 항목 모두 문맥에 맞게 issue, principles, cohesive 로 정정 필요\n⑤ 진단: (A) issue 는 맞으나 (B) rules 로 오독해 오답 선택 → 처방: (B)는 principles 로, (C)는 cohesive 로 풀어야 정답과 일치함\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-25T19:57:35.800Z",
    "type": "네모어휘ABC",
@@ -246,27 +271,6 @@
     ],
     "answer": 2,
     "explanation": "(A)는 앞 문장에 이어 앞뒤 내용이 서로 상반되므로 '대조'의 However가, (B)는 앞의 일반 진술을 구체적 예로 뒷받침하므로 '예시'의 For example가 알맞다. 나머지 선지는 이 논리 관계와 맞지 않아 오답이다.\n【출제의도】 앞뒤 문장의 담화 관계(인과·대조·예시·재진술)를 파악하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-15T12:48:14.762Z",
-   "type": "전체문장배열",
-   "level": "중",
-   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
-   "review": null,
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
-    "passage": "① And in (3)–(5) the adverbs so , quite and much intensify the strings fond of coﬀ ee , in agreement and faster than me , respectively.\n② Th us, in (1) we could say that not adds something to the sequence destroy the garden : it negates it.\n③ Unlike Complements, these seem to relate not so much to the Head, but to the Head and Complement taken together.\n④ ’, and the answer would be ‘destroy the garden’.\n⑤ What about the elements that immediately precede the Heads, such as not , an , so , quite and much in (1)–(5)?\n⑥ We will say that the elements that precede the Head in (1)–(5) specify the Head + Complement sequence; thus, we will refer to them as Speciﬁ ers (abbreviated as ‘Spec’).\n⑦ Of course, this can only be a partial representation of the structure of phrases like those in (1)–(5).\n⑧ We can ask the question: ‘what did the defendants not do?\n⑨ In (2) the determinative an relates to the sequence analysis of the sentence , not just to the Head.",
-    "choices": [
-     "⑦-③-⑥-⑧-④-⑤-②-⑨-①",
-     "⑦-⑤-③-②-⑧-④-⑨-⑥-①",
-     "⑤-⑦-③-②-⑧-④-⑨-①-⑥",
-     "⑦-⑥-②-④-③-⑨-①-⑤-⑧",
-     "⑦-⑤-③-②-⑧-④-⑨-①-⑥"
-    ],
-    "answer": 5,
-    "explanation": "정답 배열은 ⑦-⑤-③-②-⑧-④-⑨-①-⑥. 흐름: ⑦ → ⑤ → ③ → ② → ⑧ → ④ → ⑨ → ① → ⑥ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
    }
   }
  ]
