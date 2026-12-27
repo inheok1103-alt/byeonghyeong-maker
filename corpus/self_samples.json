@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T16:20:12.366Z",
+ "updated": "2026-12-27T20:49:53.527Z",
  "samples": [
+  {
+   "ts": "2026-12-27T20:49:53.140Z",
+   "type": "우리말해석",
+   "level": "중",
+   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] [A]‌ But what if we have both adjunct pre-​modifiers and adjunct post-​modifiers?",
+    "passage": "",
+    "choices": [],
+    "answer": 0,
+    "explanation": "[모범답안] 그런데 전치사와 후치사 수식어가 모두 있는 경우는 어떻게 될까요? (구문 포인트: 전치사와 후치사 수식어가 모두 존재할 때 'both A and B' 구조를 사용하여 대조하거나 포괄하는 표현 — 반영 여부가 채점 축)\n【출제의도】 지문의 핵심 내용을 우리말 한 문장으로 정확히 서술하는 이해·표현력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-27T08:58:25.232Z",
    "type": "요지",
@@ -250,27 +265,6 @@
     ],
     "answer": 4,
     "explanation": "정답 배열은 ⑤-⑥-①-②-⑦-④-③. 흐름: ⑤(But) → ⑥ → ①(This) → ② → ⑦ → ④(Finally) → ③ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-19T21:28:37.699Z",
-   "type": "전체문장배열",
-   "level": "중",
-   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
-   "review": null,
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
-    "passage": "① Check your answers here.\n② • The soporific creature from the bottom of the sea lay in a gigantic blob on the beach for several days and then roused itself enough to consume the panic-stricken city.\n③ The state of being solvent is called solvency; the state of being insolvent is called insolvency.\n④ accidental good fortune 2.\n⑤ To be broke is to be insolvent.\n⑥ • Sam’s soporific address was acknowledged not by applause but by a chorus of snores.\n⑦ An insolvent company is one that can’t cover its debts.\n⑧ SOPORIFIC (sahp uh RIF ik) adj sleep inducing; boring; sleepy • The doctor calmed his hysterical patient by injecting him with some sort of soporific medication.\n⑨ Quick Quiz #77 Match each word in the first column with its definition in the second column.",
-    "choices": [
-     "⑤-③-⑦-⑧-⑥-②-⑨-①-④",
-     "⑤-⑦-⑨-③-②-⑧-④-⑥-①",
-     "⑤-⑦-③-⑥-⑧-②-⑨-①-④",
-     "⑦-⑤-③-⑧-⑥-②-⑨-①-④",
-     "⑤-⑦-③-⑧-⑥-②-⑨-①-④"
-    ],
-    "answer": 5,
-    "explanation": "정답 배열은 ⑤-⑦-③-⑧-⑥-②-⑨-①-④. 흐름: ⑤ → ⑦ → ③ → ⑧ → ⑥ → ② → ⑨ → ① → ④ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
    }
   }
  ]
