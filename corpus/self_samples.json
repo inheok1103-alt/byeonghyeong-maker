@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-28T01:16:12.034Z",
+ "updated": "2026-12-28T08:16:21.207Z",
  "samples": [
+  {
+   "ts": "2026-12-28T08:16:08.006Z",
+   "type": "전체문장배열",
+   "level": "중",
+   "audit": "정답 코드생성됨(셔플·선지·정답 전부 코드 제어) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 글의 모든 문장을 글의 흐름에 맞게 배열한 것으로 가장 적절한 것은?",
+    "passage": "① To correct the sentence, it must be replaced by the plural pronoun them.\n② Letters is a plural noun, so the pronoun used to replace it should also be plural.\n③ Problems with Indefinite Pronouns Indefinite pronouns include the following: all another any anybody anyone anything both each either everybody everyone everything few little many most much neither no one nobody none nothing one other others several some somebody someone\n④ Put another way, the rule is this: If a pronoun is plural, the word it refers to (also known as its antecedent) must be plural; if a pronoun is singular, the word it refers to must be singular.\n⑤ The sentence doesn’t make sense because it is the wrong pronoun.\n⑥ Read this sentence: After I saw whom the letters were from, I tossed it in the wastebasket.\n⑦ Pronouns must agree in number with the words they refer to (their antecedents).",
+    "choices": [
+     "⑦-③-④-①-②-⑤-⑥",
+     "⑦-⑥-②-⑤-①-④-③",
+     "⑥-⑦-⑤-②-①-④-③",
+     "⑦-⑥-①-③-④-⑤-②",
+     "⑦-⑥-⑤-②-①-④-③"
+    ],
+    "answer": 5,
+    "explanation": "정답 배열은 ⑦-⑥-⑤-②-①-④-③. 흐름: ⑦ → ⑥ → ⑤ → ② → ① → ④ → ③ — 문두 연결어·지시어가 바로 앞 문장을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: 지문 ② 'Letters is a plural noun'를 오독하여 'letters'가 항상 복수명사라고 생각함. → 처방: 문제의 'letters'는 '편지'라는 뜻으로, 문맥에 따라 복수·단수로 쓰일 수 있음을 기억할 것.\n② 진단: 지문 ⑥ 'whom'과 ⑦ 'agree in number' 관계를 혼동하여 대입 순서를 잘못 짚음. → 처방: 대명사가 앞서는지 뒤서는지와 상관없이, 반드시 선행어(antecedent)와 수 일치 여부를 확인할 것.\n③ 진단: 지문 ④의 'If a pronoun is plural...' 규정을 너무 literal 하게 해석해 순서 정렬을 기계적으로 시도함. → 처방: 규칙은 '수 일치' 원리일 뿐, 문장 배치 논리와는 별개임을 구분하고 지문의 논리 흐름을 따라 배열할 것.\n④ 진단: 지문 ⑤ 'The sentence doesn’t make sense'에만 집중하여 정답이 논리적 배열임을 간과함. → 처방: 오답의 ' nonsensical' 함정에서 벗어나, 각 문장이 문단 구성에 어떻게 기여하는지 전체 흐름을 파악할 것.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-28T01:15:51.492Z",
    "type": "글의순서",
@@ -246,25 +271,6 @@
     ],
     "answer": 5,
     "explanation": "원문 전개 순서는 (C) - (B) - (A)이다. 각 단락의 지시어·연결어가 앞 내용을 받아 이 순서로만 논리가 이어진다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-21T09:02:45.414Z",
-   "type": "우리말해석",
-   "level": "중",
-   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] WEEK 30 DAY 5 REVIEW Because you are learning these new words in context, they will stay with you.",
-    "passage": "",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE\n【출제의도】 지문의 핵심 내용을 조건에 맞게 영어로 산출하는 표현력·정확성을 평가한다(조건 준수 포함)."
    }
   }
  ]
