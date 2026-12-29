@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-29T11:10:24.976Z",
+ "updated": "2026-12-29T18:57:18.367Z",
  "samples": [
+  {
+   "ts": "2026-12-29T18:57:18.084Z",
+   "type": "네모어휘ABC",
+   "level": "중",
+   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
+    "passage": "I can (A) [remember / forget] posting the letter. I posted it on Friday morning. I'll never forget flying over the Grand Canyon. It was wonderful. We use remember/forget doing for memories of the past. The action is before the remembering. I regret spending all that money. I've got none left. Regret doing something means to be sorry because of something that happened in the past. I tried clicking on the box, but it doesn't work. (B) [Try / stop] doing something (C) [means / stops] to do something which might solve a problem. There's too much noise. Can you all stop talking, please? Stop doing something means to end an action, to finish doing it. I'm applying for a visa. It means filling in this form. Means doing something expresses the idea of one thing resulting in another. The teacher told everyone to be quiet, but they just went on talking. Go on doing something means to continue doing it. My shoes need cleaning. This means that my shoes need to be cleaned (see Unit 59B).",
+    "choices": [
+     "(A) remember - (B) Try - (C) means",
+     "(A) remember - (B) stop - (C) means",
+     "(A) forget - (B) Try - (C) means",
+     "(A) remember - (B) Try - (C) stops",
+     "(A) forget - (B) stop - (C) stops"
+    ],
+    "answer": 1,
+    "explanation": "정답 조합: (A) remember - (B) Try - (C) means. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n② 진단: 선지 (B) 'Try'를 선택한 학생은 '시도하다'라는 의미에만 집중하여, '시도하는 과정 itself'을 의미한다는 문법적 특징을 간과한 것으로 보인다. 지문에서 'Try doing'은 '문제를 해결할 수 있을지 시험해보는 과정'을 의미하지만, 정답인 'stop doing'은 '행동을 종료한다'는 뜻과 연결되지 않았을 가능성이 높다. → 처방: 'doing' 형태가 동사 앞에서는 '행동 그 자체'를 의미한다는 점을 다시 확인하고, 지문 예시('Can you all stop talking?')를 보며 'stop doing'이 '행동을 종료한다'는 문구와 정확히 매칭되는지 연습한다.\n③ 진단: 선지 (C) 'means'를 선택한 학생은 '의미하다'라는 단어의 사전적 정의에만 의존하여, 문법 패턴 'means doing'이 '~하게 됨/~하는 결과'를 나타내는 구조임을 파악하지 못한 것으로 보인다. 지문에서 'means doing'은 'one thing resulting in another(한 가지가 또 다른 결과를 냄)'라는 설명이 있으나, 이를 문장 전체의 흐름과 연결하지 못했을 가능성이 높다. → 처방: 'means doing' 구조가 '~하게 된다/~하는 결과'를 나타낸다는 점을 문장에서 직접 확인해보고, 지문 예시('My shoes need cleaning. This means that...')를 보며 결과 관계로 자연스럽게 이어지는지 연습한다.\n④ 진단: 선지 (C) 'stops'를 선택한 학생은 동사 'stop'의 3인칭 단수 형태를 명사인 'means'로 혼동한 것으로 보인다. 지문에서 '(C) means / stops'의 대조 구조가 제시되어 있었음에도, 문법 용어의 철자나 형태에만 집중하다 정답과 다른 형태를 선택했을 가능성이 높다. → 처방: 'means'와 'stops'가 문장 내에서 명사와 동사로 각각 다른 역할을 한다는 점을 명확히 하고, 빈칸 앞에 오는 품사(여기서는 관용적 표현의 일부)를 확인하는 습관을 들이도록 한다.\n⑤ 진단: 선지 (A) 'forget'와 (B) 'stop'을 동시에 선택한 학생은 'past 의 기억'과 '행동의 종료'라는 두 개념을 모두 혼동한 것으로 보인다. 지문에서 'forget doing'은 '이미 일어난 과거의 행동에 대한 기억'이고, 'stop doing'은 '현재 진행 중인 행동을 종료'한다는 점이 혼동되어, 두 개의 오답을 동시에 선택했을 가능성이 높다. → 처방: 'forget doing'과 'stop doing'이 각각 어떤 시점과 의미를 가지는지(과거 회상 vs 현재 종료)를 표로 정리하여, 문맥이 '과거의 기억'인지 '현재의 행동 종료'인지 구분하는 연습을 한다.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-28T19:11:21.438Z",
    "type": "글의순서",
@@ -256,21 +281,6 @@
     ],
     "answer": 3,
     "explanation": "정답 ⓒ: 문맥상 'predicate'가 와야 하는데 'agreeable'가 쓰여 부적절하다 — 정답 'predicate'는 문장 성분(주어 John)의 성질을 기술하는 역할(수식)이며, 앞선 'subjectless'와 'copular'과의 대조 구조에서 '성질 서술'의 방향이 뒤의 'agreeable'과는 정반대(부정/부적절)인 문맥 극성 차이 때문이다.. [극성] 정답=성질 서술/수식 ↔ 오답=일치/합의\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-23T10:15:59.864Z",
-   "type": "우리말해석",
-   "level": "중",
-   "audit": "대상 문장 코드선정(복문 우선)·원문 발문 포함",
-   "review": null,
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 밑줄 친 문장을 우리말로 해석하시오.\n[원문] If how were in spec-ForceP, we would be unable to account for the observation that it follows the boldprinted topic phrase in (16a), given Rizzi’s assumption that ForceP is always the highest projection in a split CP.",
-    "passage": "",
-    "choices": [],
-    "answer": 0,
-    "explanation": "[모범답안] 만약 우리가 spec-ForceP에 있었다면, 리치의 가정에 따르면 ForceP는 항상 분할 CP에서 가장 높은 투사이기 때문에 (16a)에서 굵은 글씨로 표시된 주제 구 뒤에 온다는 관찰 결과를 설명할 수 없을 것입니다.\n【출제의도】 지문의 핵심 내용을 우리말 한 문장으로 정확히 서술하는 이해·표현력을 평가한다."
    }
   }
  ]
