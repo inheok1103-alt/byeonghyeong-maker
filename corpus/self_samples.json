@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-30T17:02:14.457Z",
+ "updated": "2026-12-30T22:12:54.934Z",
  "samples": [
+  {
+   "ts": "2026-12-30T22:12:34.928Z",
+   "type": "글의순서",
+   "level": "중",
+   "audit": "정답 코드생성됨(분할·셔플을 코드가 수행) · 코드권위 정답(순서·배열형) — 솔버 교정 비활성",
+   "review": {
+    "verdict": "수정 후 사용 가능",
+    "errors": 1,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "주어진 글 다음에 이어질 글의 순서로 가장 적절한 것은?",
+    "passage": "WEEK 34 DAY 5 REVIEW As an “old hand” at vocabulary-building by the context method, you realize that this is the most natural and effective way.\n\n(A) small amount 4. neglected, untidy 5. reveal, disclose 7. alternate, shift 8. disorderly clothing or hair 9. superficial appearance, front 10. facial expression of disgust 11.\n\n(B) unwholesome, foul 13. wakeful watching 14. as bad as can be, unrelieved 16. out-of-date, obsolete 17. stupid, silly 18. choosy, particular 19. burdensome, unwieldy 20.\n\n(C) However, you also know that there is work and self-discipline too. You should carry these fine qualities right through life. The words you learn are valuable, the method is equally so. REVIEW WORDS DEFINITIONS 1. stubborn, tough 2. slander, false accusation 3. au courant c.",
+    "choices": [
+     "(A) - (C) - (B)",
+     "(B) - (A) - (C)",
+     "(B) - (C) - (A)",
+     "(C) - (A) - (B)",
+     "(C) - (B) - (A)"
+    ],
+    "answer": 4,
+    "explanation": "원문 전개 순서는 (C) - (A) - (B)이다. 각 단락의 지시어·연결어가 앞 내용을 받아 이 순서로만 논리가 이어진다.\n[오답 진단·처방]\n① 진단: 'old hand'와 'context method'에 대한 긍정적인 언급이 앞선 부분을 차지한다는 사실을 무시하고, (A)부터 (C)까지 순서대로 연결하려 했다. → 처방: 글의 흐름(서론-본론-결론) 구조를 먼저 파악한 뒤, (C)의 'However'가 전후 문장과의 대조 관계를 맺고 있음을 확인해야 한다.\n② 진단: (B)의 부정적인 단어가 (A)의 긍정적인 단어보다 먼저 온다고 생각하거나, (A)와 (C)의 연결이 어색하다고 판단해 역순으로 배열했다. → 처방: (C)는 (A)의 내용을 수용하면서 '하지만 자기 disciplne 이 필요하다'는 전제를 달며, (B)는 그 결과나 예시로서 나중에 위치한다는 논리 순서를 따져야 한다.\n③ 진단: (B)의 항목들이 (A)나 (C)와의 의미적 연관성을 고려하지 않고 단순히 단어의 난이도나 알파벳 순서에 따라 배열하려 했다. → 처방: 각 항목이 속한 범주(A, B, C)와 문단 전체의 주제(단어 학습의 자연스러움 vs. 노력의 필요성)를 먼저 파악한 뒤, 문단 간의 논리적 연결 고리를 찾아 배치해야 한다.\n⑤ 진단: (C)를 맨 앞이나 가운데로 배치하여, '자기 disciplne'을 주된 주제로 삼거나 (A)(B)와 무관하게 독자적인 문단으로 취급했다. → 처방: (C)는 (A)의 'most natural and effective way'에 대한 동의와 'work 와 self-discipline'이라는 전제를 동시에 제시하는 전환점 역할을 하므로, (A) 직후에 위치해야 함을 인식해야 한다.\n【출제의도】 응집 장치(지시어·연결어·정관사)로 글의 논리 순서를 재구성하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-30T08:02:39.060Z",
    "type": "의견영작",
@@ -248,27 +273,6 @@
     ],
     "answer": 3,
     "explanation": "(A) cooperation / (B) determination 가 글의 요지를 정확히 요약한다. 오답은 (A)나 (B) 중 하나 이상이 지문 논지와 어긋난다.\n[오답 진단·처방]\n① 진단: 'isolation'은 '고립'이나 '분리'를 의미하지만, 지문은 이집트 군이 '아랍 국가들과 협력'(cooperated with most of the Arab countries)을 했다고 명시하고 있다. 학생은 '고립된 상태'로 오독하여 정반대 의미를 부여한 것으로 보인다. → 처방: 지문에서 'cooperated with most of the Arab countries'를 핵심 키워드로 잡고, '협력'과 '저항'의 의미를 비교해 보는 연습을 한다.\n② 진단: 'resistance'는 '저항'이나 '견딤'을 뜻하지만, 지문은 이집트 군이 'deep faith and strong will'로 불가능을 가능하게 바꾸었다고 강조한다. 학생은 군의 적극적 행동보다는 수동적인 '견딤'에 초점을 맞춘 것으로 보인다. → 처방: 'will'과 'faith'가 어떻게 '불가능을 가능하게 하는가'를 분석하며, '저항'보다는 '의지'와 '협력'의 관계를 파악하도록 지도한다.\n④ 진단: 'alliance'는 '동맹'을 뜻하지만, 지문에서는 'weapon of the decrease of petrol'(석유 감소라는 무기)을 언급하며 구체적인 협력 수단을 설명하고 있다. 학생은 추상적인 '동맹' 개념에만 매몰된 것으로 보인다. → 처방: 지문 속 'cooperated with most of the Arab countries using the weapon of the decrease of petrol' 부분을 구체적으로 분석하여, 협력의 실제 수단이 무엇인지 파악하도록 한다.\n⑤ 진단: 'struggle'은 '투쟁'이나 '고생'을 의미하지만, 지문은 이집트 군이 'bravery'(용기)와 'cooperation'(협력)을 통해 승리를 거두었다고 서술한다. 학생은 과정보다 결과인 'success'에만 집중한 것으로 보인다. → 처방: 지문에서 'bravery in the battle field'와 'ended the legend' 등의 과정을 살피며, '투쟁'보다는 '협력과 용기'가 어떻게 승리를 가져오는지 되짚어보게 한다.\n【출제의도】 지문 이해를 바탕으로 유형이 요구하는 사고(파악·추론·적용)를 수행하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-24T23:33:48.650Z",
-   "type": "문장삽입",
-   "level": "중",
-   "audit": "정답 코드생성됨(추출·슬롯 배치를 코드가 수행) · 코드 생성 정답(위치표식형)",
-   "review": null,
-   "psychometric": null,
-   "q": {
-    "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
-    "passage": "[주어진 문장] dealing with how we know our environment COMPLACENT (kum PLAY sunt) adj self-satisfied; overly pleased with oneself; contented to a fault • The complacent camper paid no attention to the poison ivy around his campsite, and ended up going to the hospital.\n\nQuick Quiz #22 Match each word in the first column with its definition in the second column. Check your answers here. force someone to do something 5. making sense 7. ( ① ) group with a purpose 8. ( ② ) powerfully convincing 9. ( ③ ) • The football team won so many games that it became complacent, and the worst team in the league won the game. ( ④ ) To fall into complacency is to become comfortably uncaring about the world around you. ( ⑤ )",
-    "choices": [
-     "①",
-     "②",
-     "③",
-     "④",
-     "⑤"
-    ],
-    "answer": 3,
-    "explanation": "주어진 문장의 연결 단서가 ③ 앞뒤 문장과만 자연스럽게 이어진다(원문 위치).\n【출제의도】 주어진 문장의 지시어·연결어 단서로 흐름이 끊긴 위치를 찾는 능력을 평가한다."
    }
   }
  ]
