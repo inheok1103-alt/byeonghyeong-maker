@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-01T08:30:56.800Z",
+ "updated": "2027-01-01T17:34:05.598Z",
  "samples": [
+  {
+   "ts": "2027-01-01T17:31:22.089Z",
+   "type": "본문찾아쓰기",
+   "level": "중",
+   "audit": "정의 실제사전 확보·순환정의 차단·첫글자 코드조립",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "다음 영영풀이에 해당하는 단어를 본문에서 찾아 쓰시오. (첫 글자: c)\n[영영풀이] The process of constructing.",
+    "passage": "",
+    "choices": [],
+    "answer": 0,
+    "explanation": "[모범답안] construction (본문에 쓰인 형태 그대로 인정, 굴절형은 채점 시 명시)\n【출제의도】 영어 정의로 어휘의 문맥 의미를 판별하는 능력을 평가한다."
+   }
+  },
+  {
+   "ts": "2027-01-01T17:34:05.157Z",
+   "type": "네모어휘ABC",
+   "level": "중",
+   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
+    "passage": "The remarkable (A) [uniformity / diversity] of morphosyntactic structures and of distributional patterns revealed in rigorous typological analysis underlies the basic tenets of Radical Construction Grammar. The rejection of the building-block model of syntactic structure is grounded in the pervasive (B) [matches / mismatches] of distributional patterns across constructions within a single language and with the same construction across languages. As noted in §4, useful techniques to identify and represent language universals without syntactic building blocks—the semantic map model and multidimensional scaling—have their origins in typology. The simplification of syntactic structure proposed in Radical Construction Grammar represents the marriage of a theoretical argument from construction grammar—the presence of symbolic relations in a grammatical construction—and empirical evidence challenging syntactic relations from typology. Finally, the (C) [universality / nonuniversality] of constructions is also a result from typological research; while research in constructional analysis, frame semantics, and verbalization processes are beginning to provide a framework for identifying constructions whose universal properties can be discovered in crosslinguistic comparison.",
+    "choices": [
+     "(A) uniformity - (B) matches - (C) nonuniversality",
+     "(A) diversity - (B) mismatches - (C) nonuniversality",
+     "(A) diversity - (B) matches - (C) nonuniversality",
+     "(A) uniformity - (B) mismatches - (C) nonuniversality",
+     "(A) uniformity - (B) mismatches - (C) universality"
+    ],
+    "answer": 2,
+    "explanation": "정답 조합: (A) diversity - (B) mismatches - (C) nonuniversality. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: ① (A) uniformity 을 선택한 경우, 'typological analysis'에서 'uniformity'가 '기본 전제'라는 문맥을 놓치고, 'building-block model'과의 대비 구도를 파악하지 못해 'uniformity'를 고른 것으로 보입니다. → 처방: 'building-block model'을 '구성 요소의 나열'로, 'rejection'을 '거부'로 보고 대조 구문('underlies the basic tenets')을 찾으세요.\n③ 진단: ③ (A) diversity, (B) matches 를 선택한 경우, 'distributional patterns'가 언어 내·간에서 '일치(matches)'한다는 전제보다, 'mismatches'가 'rejection'의 근거가 된다는 흐름을 역이용했습니다. → 처방: 'rejection of the building-block model'이 'mismatches'를 전제로 한다는 논리 연결을 zipped(연결)하여 읽고, 'pervasive'는 '넓게 퍼져 있는'이므로 'mismatches'가 나온다는 점을 확인하세요.\n④ 진단: ④ (A) uniformity, (B) mismatches 를 선택한 경우, (A)에서 'uniformity'를 고른 실수와 (B)에서 'mismatches'를 올바르게 짚었으나, (C) 설문 흐름과 일치하지 않아 정답이 되지 못했습니다. → 처방: (C)는 연구 결과('result from typological research')이므로 'nonuniversality'가 온전하며, 앞선 (A)(B)의 논리가 (C)를 받쳐준다는 구조를 확인하세요.\n⑤ 진단: ⑤ (A) uniformity, (B) mismatches, (C) universality 를 선택한 경우, (A)(B)에서 오류가 있고 (C)까지 'universality'를 붙여 정답과 정반대의 조합이 되었습니다. → 처방: (C)는 'nonuniversality'가 정답임을 먼저 명심하고, (A)(B)의 논리를 (C)에 대입해 정답이 2번임을 재확인하세요.\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2027-01-01T08:30:41.945Z",
    "type": "문장삽입",
@@ -223,56 +263,6 @@
     ],
     "answer": 1,
     "explanation": "글의 핵심 논지는 'The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.'이며, 정답 선지가 이를 정확히 반영한다. 오답은 서로 다른 논리 오류(인과 전도·범위 축소·과잉 일반화·정도·빈도 왜곡)로 설계되어, 각기 한 지점에서만 논지와 어긋난다.\n[선지 분석] ① 정답 — 핵심 논지 반영 · ② 오답 — 원인과 결과를 뒤바꿈 · ③ 오답 — 지나치게 확대 해석 · ④ 오답 — 지나치게 확대 해석 · ⑤ 오답 — 정도·빈도를 왜곡\n【출제의도】 필자의 주장을 한 문장으로 요약·판단하는 능력을 평가한다. [핵심 논지: The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.]"
-   }
-  },
-  {
-   "ts": "2026-12-27T01:38:06.249Z",
-   "type": "네모어휘ABC",
-   "level": "중",
-   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 3,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
-    "passage": "How to calculate credits for classes taken in a community colleges is another (A) [issue / solution] that we must consider. ✓ Another issue that we must consider is how to calculate credits for classes taken in a community college. Here’s the point: So far, we have identified three main (B) [rules / principles] of clarity. Two are about sentences: • Make main characters the subjects of sentences. • Make important actions verbs. The third is about sentences as well, but it also explains how sentences flow together: • Put old information before new information. These principles usually complement one another, but if you have to choose among them, favor the third. The way you ­organize old and new information determines how ­(C) [fragmented / cohesive] readers will find your writing. And for readers, a passage’s overall cohesion trumps the clarity of individual sentences.",
-    "choices": [
-     "(A) solution - (B) rules - (C) fragmented",
-     "(A) issue - (B) principles - (C) cohesive",
-     "(A) solution - (B) rules - (C) cohesive",
-     "(A) solution - (B) principles - (C) cohesive",
-     "(A) issue - (B) rules - (C) cohesive"
-    ],
-    "answer": 2,
-    "explanation": "정답 조합: (A) issue - (B) principles - (C) cohesive. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: (A) solution 로 오독해 어색함을 감지함 → 처방: (A)는 문맥상 'consider(고려해야 할) something'이므로 issue 가 적절함\n③ 진단: (B) rules 로 오독해 경직된 문체로 이어짐 → 처방: (B)는 'clarity 의 three main ~'이므로 abstract 한 principles 가 적절함\n④ 진단: (A) solution, (B) rules, (C) cohesive 모두 부분적으로 맞으나 조합 오류 → 처방: 세 항목 모두 문맥에 맞게 issue, principles, cohesive 로 정정 필요\n⑤ 진단: (A) issue 는 맞으나 (B) rules 로 오독해 오답 선택 → 처방: (B)는 principles 로, (C)는 cohesive 로 풀어야 정답과 일치함\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-25T19:57:35.800Z",
-   "type": "네모어휘ABC",
-   "level": "중",
-   "audit": "정답 코드생성됨(네모·조합을 코드가 구성) · ⚠ 정답-오답 근접(75%) — 복수정답 재검 권고 · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "사용 가능",
-    "errors": 0,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "(A), (B), (C)의 각 네모 안에서 문맥에 맞는 낱말로 가장 적절한 것은?",
-    "passage": "The ungrammaticality of sentences like *All hell wants to break loose can be attributed to the fact that (A) [want / lack] is a control predicate, and hence (in order to derive such a structure) it would be necessary to assume that all hell originates as the subject of want, and that (B) [hold tight / break loose] has a separate PRO subject of its own: but this would violate the requirement that (on its idiomatic use) all hell can only occur as the subject of break loose, and conversely break loose (in its idiomatic use) only allows all hell as its subject. By contrast, All hell seems to break loose is grammatical because (C) [seem / deny] is a raising predicate, and so all hell can originate as the subject of break loose and then be raised up to become the subject of the tense affix in T in the seem clause. A further property which differentiates the two types of predicate is that raising predicates like seem preserve truth-functional equivalence under passivisation, so that (89a) below is synonymous with (89b):",
-    "choices": [
-     "(A) want - (B) break loose - (C) deny",
-     "(A) want - (B) break loose - (C) seem",
-     "(A) lack - (B) break loose - (C) deny",
-     "(A) lack - (B) hold tight - (C) seem",
-     "(A) lack - (B) hold tight - (C) deny"
-    ],
-    "answer": 2,
-    "explanation": "정답 조합: (A) want - (B) break loose - (C) seem. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: A 가 'want', B 가 'break loose', C 가 'deny'라고 선택함 → 처방: C 는 반드시 'seem'이어야 진술된 구조성을 설명할 수 있다\n③ 진단: A 가 'lack', B 가 'break loose', C 가 'deny'라고 선택함 → 처방: A 는 control predicate 이므로 'want'이어야 하고, C 는 raising predicate 이므로 'seem'이어야 한다\n④ 진단: A 가 'lack', B 가 'hold tight', C 가 'seem'이라고 선택함 → 처방: A 는 'want', B 는 'break loose', C 는 'seem'으로 정답(2번)의 조합을 따를 것\n⑤ 진단: A 가 'lack', B 가 'hold tight', C 가 'deny'라고 선택함 → 처방: 정답 2번(A:want, B:break loose, C:seem)의 구조를 반드시 확인할 것\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
    }
   }
  ]
