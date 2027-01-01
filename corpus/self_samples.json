@@ -1,6 +1,31 @@
 {
- "updated": "2027-01-01T00:46:59.149Z",
+ "updated": "2027-01-01T08:30:56.800Z",
  "samples": [
+  {
+   "ts": "2027-01-01T08:30:41.945Z",
+   "type": "문장삽입",
+   "level": "중",
+   "audit": "정답 코드생성됨(추출·슬롯 배치를 코드가 수행) · 코드 생성 정답(위치표식형)",
+   "review": {
+    "verdict": "사용 가능",
+    "errors": 0,
+    "multi": ""
+   },
+   "psychometric": null,
+   "q": {
+    "instruction": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+    "passage": "[주어진 문장] With this in mind, when dopamine levels increase incredibly fast when scrolling social media, the brain then thinks, ‘Wow, how are my dopamine levels so high?\n\nRay English 지문 전문 · 원문 그대로 24번 제목 · T I T L E 도파민의 시소 제목 스크롤로 급등한 도파민이 항상성 때문에 기준선 아래로 급락한다 — '도파민 시소' 소재 소셜미디어와 도파민 Social media and dopamine 주제 스크롤로 급등한 도파민은 항상성 때문에 기준선 아래로 급락한다 Dopamine spikes from scrolling crash below baseline 제목 도파민 시소 The Dopamine Seesaw: How Scrolling Makes You Feel 한눈에 소셜미디어를 스크롤하면 도파민이 급등해 기분이 좋아지지만, 뇌는 늘 균형(항상성)을 추구하므로 곧 기준선 ‘아래로’ 급락해 오 히려 더 우울해 진다. ‘오른 것은 내려온다’는 원리가 작동하는 ‘도파민 시소’가 글의 핵심이다. 지문 전문 — 시험지 원문 Let’s look at what is occurring in your brain when scrolling on social media, a quick dopamine activity. You open your social media apps and immediately you notice you feel really good, your dopamine levels increase incredibly fast and pleasure is experienced in your brain. ( ① ) The challenge this creates is as with everything in our universe: as the laws of physics explain, ‘what goes up, must come down’. ( ② ) Your brain and body are always seeking something called ‘homeostasis’, which simply means balance. ( ③ ) ’ In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling. ( ④ ) 지문 전문 · 원문 그대로 ( ⑤ )",
+    "choices": [
+     "①",
+     "②",
+     "③",
+     "④",
+     "⑤"
+    ],
+    "answer": 3,
+    "explanation": "주어진 문장의 연결 단서가 ③ 앞뒤 문장과만 자연스럽게 이어진다(원문 위치).\n[오답 진단·처방]\n① 진단: 문장 내용이 '급등한 도파민의 기준선 하락'에 대한 설명인지, 아니면 '도파민 급등 전의 쾌락 경험'에 대한 설명인지 구분하지 못함. → 처방: ①번은 '급등 전 쾌락 경험'에 대한 서술이므로, '기준선 하락' 논의가 나오는 이후 위치(③~⑤번대)로 옮겨야 함.\n② 진단: 문장이 '물리법칙(무엇이 오르면 내려온다)'을 언급했으나, 뇌의 항상성 개념과의 연결고리를 놓침. → 처방: ②번은 '무엇이 오르면 내려온다'는 물리 법칙 소개이므로, 뇌의 항상성 추구와 연결된 논의가 나오는 위치로 옮겨야 함.\n④ 진단: 문장이 '뇌와 몸이 항상성을 추구한다'는 내용으로 시작했으나, 그 뒤의 '급락' 결과로 이어지는 논리 연결이 끊김. → 처방: ④번은 '항상성 추구' 서술이므로, 그 결과를 보여주는 '급락' 논의가 나오는 위치로 옮겨야 함.\n⑤ 진단: 문장이 '오른 것은 내려온다'는 원리를 언급했으나, 이것이 '도파민 시소'라는 메타포와 연결되는 맥락이 부족함. → 처방: ⑤번은 '오른 것은 내려온다'는 원리 설명이므로, 이 원리가 '도파민 시소'라는 주제로 귀결되는 위치로 옮겨야 함.\n【출제의도】 주어진 문장의 지시어·연결어 단서로 흐름이 끊긴 위치를 찾는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2026-12-30T22:12:34.928Z",
    "type": "글의순서",
@@ -248,31 +273,6 @@
     ],
     "answer": 2,
     "explanation": "정답 조합: (A) want - (B) break loose - (C) seem. 각 네모에서 문맥 극성상 원문 형태만 성립한다.\n[오답 진단·처방]\n① 진단: A 가 'want', B 가 'break loose', C 가 'deny'라고 선택함 → 처방: C 는 반드시 'seem'이어야 진술된 구조성을 설명할 수 있다\n③ 진단: A 가 'lack', B 가 'break loose', C 가 'deny'라고 선택함 → 처방: A 는 control predicate 이므로 'want'이어야 하고, C 는 raising predicate 이므로 'seem'이어야 한다\n④ 진단: A 가 'lack', B 가 'hold tight', C 가 'seem'이라고 선택함 → 처방: A 는 'want', B 는 'break loose', C 는 'seem'으로 정답(2번)의 조합을 따를 것\n⑤ 진단: A 가 'lack', B 가 'hold tight', C 가 'deny'라고 선택함 → 처방: 정답 2번(A:want, B:break loose, C:seem)의 구조를 반드시 확인할 것\n【출제의도】 문맥상 적절한 낱말 쓰임(반의·유의 혼동)을 판단하는 능력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-25T13:58:35.047Z",
-   "type": "요약문AB",
-   "level": "중",
-   "audit": "정답 코드생성됨((A)(B) 쌍 코드 셔플) · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 2,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 내용을 한 문장으로 요약하고자 한다. 빈칸 (A), (B)에 들어갈 말로 가장 적절한 것은?",
-    "passage": "If we compare life and thought in the periods of pre and post October war, we will find great contradictions. The legend of the unbeatable army of Isreal was broken. The whole hemisphere witnessed the greatness of the Egyptian army.In the pre war period , the press as well as the broadcast mediaused to spread a false saying about the noncrossable canal due to the enemy's defenses,such as the autodirected air craft known as the Phantom. However , the post war era showed the whole world that deep faith and strong will can change the impossible into the possible. The Egyptian army reorganized its forces . They co operated with most of the Arab countries using the weapon of the decrease of petrol.Soldiers as well as flying eagles in Egyptian planes showed a great bravery in the battle field . They ended the legend of the the undefeatable army. Still in the post war era , we celeberate the 6th of October as our liberation Day in which Sinai was restored , Egypt was rebuilt, and the Arab honour was regained.\n\n─────────\n[요약문] The Egyptian army overcame impossible odds through cooperation and determination, restoring national honor. (A) cooperation (B) determination",
-    "choices": [
-     "(A) isolation … (B) hesitation",
-     "(A) resistance … (B) weakness",
-     "(A) cooperation … (B) determination",
-     "(A) alliance … (B) fear",
-     "(A) struggle … (B) success"
-    ],
-    "answer": 3,
-    "explanation": "(A) cooperation / (B) determination 가 글의 요지를 정확히 요약한다. 오답은 (A)나 (B) 중 하나 이상이 지문 논지와 어긋난다.\n[오답 진단·처방]\n① 진단: 'isolation'은 '고립'이나 '분리'를 의미하지만, 지문은 이집트 군이 '아랍 국가들과 협력'(cooperated with most of the Arab countries)을 했다고 명시하고 있다. 학생은 '고립된 상태'로 오독하여 정반대 의미를 부여한 것으로 보인다. → 처방: 지문에서 'cooperated with most of the Arab countries'를 핵심 키워드로 잡고, '협력'과 '저항'의 의미를 비교해 보는 연습을 한다.\n② 진단: 'resistance'는 '저항'이나 '견딤'을 뜻하지만, 지문은 이집트 군이 'deep faith and strong will'로 불가능을 가능하게 바꾸었다고 강조한다. 학생은 군의 적극적 행동보다는 수동적인 '견딤'에 초점을 맞춘 것으로 보인다. → 처방: 'will'과 'faith'가 어떻게 '불가능을 가능하게 하는가'를 분석하며, '저항'보다는 '의지'와 '협력'의 관계를 파악하도록 지도한다.\n④ 진단: 'alliance'는 '동맹'을 뜻하지만, 지문에서는 'weapon of the decrease of petrol'(석유 감소라는 무기)을 언급하며 구체적인 협력 수단을 설명하고 있다. 학생은 추상적인 '동맹' 개념에만 매몰된 것으로 보인다. → 처방: 지문 속 'cooperated with most of the Arab countries using the weapon of the decrease of petrol' 부분을 구체적으로 분석하여, 협력의 실제 수단이 무엇인지 파악하도록 한다.\n⑤ 진단: 'struggle'은 '투쟁'이나 '고생'을 의미하지만, 지문은 이집트 군이 'bravery'(용기)와 'cooperation'(협력)을 통해 승리를 거두었다고 서술한다. 학생은 과정보다 결과인 'success'에만 집중한 것으로 보인다. → 처방: 지문에서 'bravery in the battle field'와 'ended the legend' 등의 과정을 살피며, '투쟁'보다는 '협력과 용기'가 어떻게 승리를 가져오는지 되짚어보게 한다.\n【출제의도】 지문 이해를 바탕으로 유형이 요구하는 사고(파악·추론·적용)를 수행하는 능력을 평가한다."
    }
   }
  ]
