@@ -1,6 +1,27 @@
 {
- "updated": "2027-01-01T17:34:05.598Z",
+ "updated": "2027-01-01T23:48:38.950Z",
  "samples": [
+  {
+   "ts": "2027-01-01T23:48:38.595Z",
+   "type": "밑줄함의",
+   "level": "중",
+   "audit": "⚠ 솔버 응답 없음(판정 보류)",
+   "review": null,
+   "psychometric": null,
+   "q": {
+    "instruction": "밑줄 친 부분이 다음 글에서 의미하는 바로 가장 적절한 것은?",
+    "passage": "Look at these two sentences. ACTIVE Bell invented the telephone. PASSIVE <u>The telephone was invented by Bell</u>. The two sentences have the same meaning, but they are about different things. One sentence is about Bell, and the other is about the telephone. Each sentence begins with the subject. The subject is the startingpoint of the sentence, the thing we are talking about. The new information about the subject comes at the end of the sentence. We say Bell invented the telephone because we are talking about Bell, and the new information is that he invented the telephone. When the subject is the person or thing doing the action (the agent), then we use an active verb. ACTIVE We say The telephone was invented by Bell because we are talking about the telephone, and the new information is that it was invented by Bell. When the subject is not the agent (is not doing the action), then we use a passive verb. PASSIVE",
+    "choices": [
+     "전화기의 발명에 Bell의 공헌이 필수적이었다.",
+     "Bell이 전화기를 발명한 직후, 전화기는 널리 퍼져 나갔다.",
+     "Bell은 전화기의 유일한 발명가이다.",
+     "The invention of the telephone is credited to Bell's ingenuity.",
+     "전화기는 Bell이 발명한 최초의 통신 기기였다."
+    ],
+    "answer": 4,
+    "explanation": "밑줄 친 부분은 'The invention of the telephone is credited to Bell's ingenuity.'을 함의한다.\n【출제의도】 밑줄 친 표현의 표면 의미가 아닌 문맥상 함축을 추론하는 능력을 평가한다."
+   }
+  },
   {
    "ts": "2027-01-01T17:31:22.089Z",
    "type": "본문찾아쓰기",
@@ -238,31 +259,6 @@
     "choices": [],
     "answer": 0,
     "explanation": "[모범답안] 그런데 전치사와 후치사 수식어가 모두 있는 경우는 어떻게 될까요? (구문 포인트: 전치사와 후치사 수식어가 모두 존재할 때 'both A and B' 구조를 사용하여 대조하거나 포괄하는 표현 — 반영 여부가 채점 축)\n【출제의도】 지문의 핵심 내용을 우리말 한 문장으로 정확히 서술하는 이해·표현력을 평가한다."
-   }
-  },
-  {
-   "ts": "2026-12-27T08:58:25.232Z",
-   "type": "요지",
-   "level": "중",
-   "audit": "검증 통과 · ⚠ 솔버 응답 없음(판정 보류)",
-   "review": {
-    "verdict": "수정 후 사용 가능",
-    "errors": 2,
-    "multi": ""
-   },
-   "psychometric": null,
-   "q": {
-    "instruction": "다음 글의 요지로 가장 적절한 것은?",
-    "passage": "",
-    "choices": [
-     "과거완료는 화자 시점과 보고된 사건의 기준 시점을 연결하고, 그 기준 시점에서 다시 사건의 시간으로 거슬러 올라가 양쪽 모두 과거 시제를 표현한다.",
-     "과거완료는 화자 시점에서 기준 시점까지의 시간 관계만을 규정한다.",
-     "과거완료는 화자 시점부터 사건의 시간까지 모든 시간을 포괄하는 미래 지향적 표현이다.",
-     "과거완료는 화자 시점과 사건의 시간만을 연결하며 중간 과정은 배제한다.",
-     "과거완료는 기준 시점에서 사건의 시간으로 거슬러 올라가 화자 시점의 보고된 사건을 규정한다."
-    ],
-    "answer": 1,
-    "explanation": "글의 핵심 논지는 'The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.'이며, 정답 선지가 이를 정확히 반영한다. 오답은 서로 다른 논리 오류(인과 전도·범위 축소·과잉 일반화·정도·빈도 왜곡)로 설계되어, 각기 한 지점에서만 논지와 어긋난다.\n[선지 분석] ① 정답 — 핵심 논지 반영 · ② 오답 — 원인과 결과를 뒤바꿈 · ③ 오답 — 지나치게 확대 해석 · ④ 오답 — 지나치게 확대 해석 · ⑤ 오답 — 정도·빈도를 왜곡\n【출제의도】 필자의 주장을 한 문장으로 요약·판단하는 능력을 평가한다. [핵심 논지: The past perfect tense expresses two temporal sequences: one from the speech time to the reference time of a previously reported event, and another from that reference time back to the event time of the embedded clause.]"
    }
   }
  ]
